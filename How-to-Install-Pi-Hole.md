@@ -16,7 +16,7 @@ Select `Pi-Hole`:
 
 ![homebridge-config-extra-packages](https://user-images.githubusercontent.com/3979615/76748655-4020bd00-67cf-11ea-9b05-f89a6b421116.png)
 
-At this point you will receive a warning letting you know the Homebridge UI will no longer be available on port 80 if you proceed. After installation you will need to access the Homebridge UI using https:// or via port 8581. 
+At this point you will receive a warning letting you know the Homebridge UI will no longer be available on port 80 if you proceed. After installation you will need to access the Homebridge UI using **https://** or via port **8581**. 
 
 For example:
 
