@@ -9,49 +9,36 @@ Before you start make sure you have:
 * **IP Address**
 * **Subnet Mask** - usually `/24` on home networks.
 * **Gateway IP address** - this is usually the IP address of your router.
-* **DNS Server IP addresses** - this may be the IP address of your router, or you can use `1.1.1.1,1.0.0.1` to use CloudFlare's DNS service.
+* **DNS Server IP addresses** - this may be the IP address of your router, or you can use `1.1.1.1`, `1.0.0.1` to use CloudFlare's DNS service.
 
-Run `sudo nmcli con show` to get the names of the network connections.
+Run `sudo nmtui` to run the NetworkManager Terminal UI:
 
 ```
-sudo nmcli con show
-
-NAME                UUID                                  TYPE      DEVICE
-My WiFi SSID        82bcc2b6-f73d-4e9e-bfd8-fb165f355e6e  wifi      wlan0
-Wired connection 1  9d4cf8d9-cad7-3185-be24-3091293ecd97  ethernet  eth0
+sudo nmtui
 ```
 
-If you are wanting to set a static IP address for the WiFi connection, replace "Wired connection 1" with the name shown in the step above.
+This will bring up this screen:
 
-```bash
-sudo nmcli con mod "Wired connection 1" \ # <-- replace with connection name above
-  ipv4.method manual \
-  ipv4.addr "192.168.1.103/24" \          # <-- desired IP + subnet mask /24
-  ipv4.gateway "192.168.1.1" \            # <-- default gateway ip, usually your router IP
-  ipv4.dns "1.1.1.1,1.0.0.1"              # <-- dns server IP addresses to use
+![nmtui-initial](https://user-images.githubusercontent.com/3979615/76745683-698b1a00-67ca-11ea-99be-814e930dc2b7.png)
+
+Select the connection you wish to set the static IP address for:
+
+![nmtui-select-connection](https://user-images.githubusercontent.com/3979615/76746090-08b01180-67cb-11ea-8821-15b0413e559c.png)
+
+Navigate to the `IPv4 CONFIGURATION` section and change net configuration type to `Manual`.
+
+![nmtui-set-connection-type-manual](https://user-images.githubusercontent.com/3979615/76746248-4f9e0700-67cb-11ea-9dae-d1d1902dcd7d.png)
+
+Then click on `<SHOW>` to expand the IPv4 options.
+
+![nmtui-show](https://user-images.githubusercontent.com/3979615/76746370-82e09600-67cb-11ea-907a-7b962def6094.png)
+
+Fill in the connection details. Don't forget to add the subnet mast to the end of the IP address you assign.
+
+![nmtui-npmtp-static-io](https://user-images.githubusercontent.com/3979615/76746510-bcb19c80-67cb-11ea-8941-596838a75204.png)
+
+Select `OK` then close the NetworkManager Terminal UI. Then reboot your system to make the changes take effect:
+
 ```
-
-Here's a template you can use without the comments:
-
-> Make sure you repace the details with your own values before running this command!
-
-```bash
-sudo nmcli con mod "Wired connection 1" \
-  ipv4.method manual \
-  ipv4.addr "YOUR_IP_ADDRESS_HERE/24" \
-  ipv4.gateway "ROUTER_IP_ADDRESS_HERE" \
-  ipv4.dns "1.1.1.1,1.0.0.1"
-```
-
-Now `sudo reboot` and your device should have the new IP address assigned.
-
-You can revert this change buy running this command, changing just the network name as required:
-
-```bash
-nmcli con mod "Wired connection 1" \
-  ipv4.addresses "" \
-  ipv4.gateway "" \
-  ipv4.dns "" \
-  ipv4.dns-search "" \
-  ipv4.method "auto"
+sudo reboot
 ```
