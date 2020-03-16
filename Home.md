@@ -12,3 +12,7 @@
 ## Third Party Apps
 
 * [[How To Install Pi Hole]]
+
+## Node.js
+
+* [How To Update Node.js](https://github.com/homebridge/homebridge-raspbian-image#updating-nodejs)
