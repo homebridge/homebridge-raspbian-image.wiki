@@ -1,6 +1,6 @@
 SSH is built into Linux distributions and Mac OS, and is an optional feature in Windows 10. For older Windows versions and mobile devices, third-party SSH clients are available.
 
-You will need to know the IP address of your device to connect via SSH. See [[How To Find IP Address]] for instructions on how to do this.
+**You will need to know the IP address of your device to connect via SSH. See [[How To Find IP Address]] for instructions on how to do this.**
 
 See the following guides for using SSH with the OS on your computer or device:
 
