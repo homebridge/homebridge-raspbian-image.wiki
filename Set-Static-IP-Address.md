@@ -38,8 +38,8 @@ Here's a template you can use without the comments:
 ```bash
 sudo nmcli con mod "Wired connection 1" \
   ipv4.method manual \
-  ipv4.addr "192.168.1.103/24" \
-  ipv4.gateway "192.168.1.1" \
+  ipv4.addr "YOUR_IP_ADDRESS_HERE/24" \
+  ipv4.gateway "ROUTER_IP_ADDRESS_HERE" \
   ipv4.dns "1.1.1.1,1.0.0.1"
 ```
 
