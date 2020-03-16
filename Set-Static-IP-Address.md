@@ -24,7 +24,7 @@ Wired connection 1  9d4cf8d9-cad7-3185-be24-3091293ecd97  ethernet  eth0
 If you are wanting to set a static IP address for the WiFi connection, replace "Wired connection 1" with the name shown in the step above.
 
 ```bash
-sudo nmcli con mod "Wired connection 1" \      # <-- replace with connection name above
+sudo nmcli con mod "Wired connection 1" \ # <-- replace with connection name above
   ipv4.method manual \
   ipv4.addr "192.168.1.103/24" \          # <-- desired IP + subnet mask /24
   ipv4.gateway "192.168.1.1" \            # <-- default gateway ip, usually your router IP
