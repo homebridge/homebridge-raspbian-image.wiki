@@ -4,12 +4,17 @@ The best and easiest way to ensure your Raspberry Pi running Homebridge gets the
 
 If you still need to set a static IP address on your Raspberry Pi you can follow the instructions below.
 
+- [How To Set A Static IP Address](#how-to-set-a-static-ip-address)
+- [Revert Back To DHCP](#revert-back-to-dhcp)
+
 Before you start make sure you have:
 
 * **IP Address**
 * **Subnet Mask** - usually `/24` on home networks.
 * **Gateway IP address** - this is usually the IP address of your router.
 * **DNS Server IP addresses** - this may be the IP address of your router, or you can use `1.1.1.1`, `1.0.0.1` to use CloudFlare's DNS service.
+
+## How To Set A Static IP Address
 
 Run `sudo nmtui` to run the NetworkManager Terminal UI:
 
@@ -37,10 +42,20 @@ Fill in the connection details. Don't forget to add the subnet mast to the end o
 
 ![nmtui-npmtp-static-io](https://user-images.githubusercontent.com/3979615/76746510-bcb19c80-67cb-11ea-8941-596838a75204.png)
 
-Select `OK` then close the NetworkManager Terminal UI. Then reboot your system to make the changes take effect:
+Select `OK` then close the NetworkManager Terminal UI. Then reboot your system for changes take effect:
 
 ```
 sudo reboot
 ```
 
+## Revert Back To DHCP
+
 To revert your changes, follow the same steps, but change the `IPv4 CONFIGURATION` mode to `Automatic` and remove the assigned IP Address, Gateway and DNS servers.
+
+![nmtui-revert-back-to-dhcp](https://user-images.githubusercontent.com/3979615/76747378-267e7600-67cd-11ea-9752-30ecb6e666c9.png)
+
+Select `OK` then close the NetworkManager Terminal UI. Then reboot your system for changes take effect:
+
+```
+sudo reboot
+```
