@@ -17,7 +17,7 @@ Run `sudo nmtui` to run the NetworkManager Terminal UI:
 sudo nmtui
 ```
 
-This will bring up this screen, select `Edit a network connection`.
+This will bring up this screen, select `Edit a connection`:
 
 ![nmtui-initial](https://user-images.githubusercontent.com/3979615/76745683-698b1a00-67ca-11ea-99be-814e930dc2b7.png)
 
