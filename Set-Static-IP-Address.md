@@ -42,3 +42,5 @@ Select `OK` then close the NetworkManager Terminal UI. Then reboot your system t
 ```
 sudo reboot
 ```
+
+To revert your changes, follow the same steps, but change the `IPv4 CONFIGURATION` mode to `Automatic` and remove the assigned IP Address, Gateway and DNS servers.
