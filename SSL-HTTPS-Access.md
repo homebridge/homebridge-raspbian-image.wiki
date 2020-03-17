@@ -74,6 +74,8 @@ If everything worked you should see no warnings from the reload command. You sho
 
 ## Redirect HTTP to HTTPS
 
+> If you decide to setup Pi-Hole you will need to manually remove this file.
+
 To setup a redirect from `http://` to `https://` create a new file:
 
 `nano /etc/nginx/sites-enabled/YOUR_DOMAIN_HERE-redirect`
