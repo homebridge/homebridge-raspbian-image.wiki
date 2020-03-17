@@ -24,9 +24,9 @@ sudo nginx -s reload
 
 ## Let's Encrypt / Certbot
 
-> If you have Pi-Hole running on port 80 you will not be able to follow these instructions to install a valid certificate using Certbot.
+> The Homebridge team does not provide user support for setting up Certbot. See https://certbot.eff.org.
 
-> We do not provide support for setting up CertBot. See https://certbot.eff.org/help/.
+> If you have Pi-Hole running on port 80 you will not be able to follow these instructions to install a valid certificate using Certbot.
 
 Before you start make sure you have done the following:
 
