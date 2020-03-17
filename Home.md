@@ -46,3 +46,15 @@
 | **Default SSH Password**                | `raspberry`                              |
 | **Default Homebridge UI Username**      | `admin`                                  |
 | **Default Homebridge UI Password**      | `admin`                                  |
+
+## Default Ports
+
+These are the ports that are open / in use on a standard, unmodified installation of the Homebridge Raspbian Image.
+
+| Service                               | Port                                           |
+|---------------------------------------|------------------------------------------------|
+| **SSH**                               | 22                                             |
+| **HTTP Nginx -> Homebridge Web UI**   | 80                                             |
+| **HTTPS Nginx -> Homebridge Web UI**  | 443                                            |
+| **HTTP Homebridge Web UI**            | 8581                                           |
+| **Homebridge**                        | 51000-52000 (randomly assigned on first boot)  |
