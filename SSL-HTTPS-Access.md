@@ -24,4 +24,54 @@ sudo nginx -s reload
 
 ## Let's Encrypt / Certbot
 
+> If you have Pi-Hole running on port 80 you will not be able to follow these instructions to install a valid certificate using Certbot.
+
+Before you start make sure you have done the following:
+
+* Use your router to port forward requests from:
+  * `80` -> `<Raspberry Pi IP>:80`
+  * `442` -> `<Raspberry Pi IP>:442`
+* Setup your domain name DNS to point to your public IP address
+
+Install Certbot:
+
+```
+sudo apt-get install certbot python-certbot-nginx
+```
+
+Run Certbot and follow the wizard:
+
+```
+sudo certbot certonly --nginx
+```
+
+Once completed you should see a message like this:
+
+```
+IMPORTANT NOTES:
+ - Congratulations! Your certificate and chain have been saved at:
+   /etc/letsencrypt/live/YOUR_DOMAIN_HERE/fullchain.pem
+   Your key file has been saved at:
+   /etc/letsencrypt/live/YOUR_DOMAIN_HERE/privkey.pem
+```
+
+Create a symlink to where Nginx expects to find the SSL certificate for the Homebridge UI:
+
+> Replace `YOUR_DOMAIN_HERE` with the domain name you entered in the previous step.
+
+```
+ln -sf /etc/letsencrypt/live/YOUR_DOMAIN_HERE/fullchain.pem /etc/nginx/ssl/homebridge.local.crt
+ln -sf /etc/letsencrypt/live/YOUR_DOMAIN_HERE/privkey.pem /etc/nginx/ssl/homebridge.local.key
+```
+
+Reload Nginx using the following command:
+
+```
+nginx -s reload
+```
+
+If everything worked you should see no warnings from the reload command. You should now be able to access the Homebridge UI by connecting to `https://YOUR_DOMAIN_HERE`.
+
+
+
 
