@@ -2,6 +2,22 @@ Secure HTTPS access for the Homebridge UI is enabled by default. The certificate
 
 * `https://<your ip or homebridge.local>`
 
+## Redirect HTTP to HTTPS
+
+> If you have already enabled Pi-Hole you should attempt to redirect http to https using this method.
+
+To setup a redirect from `http://` to `https://` run the `homebridge-config` command and select `Nginx Options`:
+
+![homebridge-config-nginx-options](https://user-images.githubusercontent.com/3979615/76852314-1d5dd980-689f-11ea-84a2-4db3132724d6.png)
+
+Ensure all three options are checked, then click `Save`:
+
+![homebridge-config-nginx-options-redirect](https://user-images.githubusercontent.com/3979615/76852370-42524c80-689f-11ea-80e9-df97edda7983.png)
+
+Nginx will now reload and all requests to `http://` will be redirected to `https://`.
+
+![homebridge-config-nginx-configured-success](https://user-images.githubusercontent.com/3979615/76852565-bd1b6780-689f-11ea-99a8-c93a01b5b1e3.png)
+
 ## Default SSL Config
 
 The self-signed SSL/TLS certificate and private key are generated on your device the first time you boot the [Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image).
@@ -79,20 +95,3 @@ The Certbot packages on your system come with a cron job or systemd timer that w
 ```
 sudo certbot renew --dry-run
 ```
-
-## Redirect HTTP to HTTPS
-
-> If you have already enabled Pi-Hole you should attempt to redirect http to https using this method.
-
-To setup a redirect from `http://` to `https://` run the `homebridge-config` command and select `Nginx Options`:
-
-![homebridge-config-nginx-options](https://user-images.githubusercontent.com/3979615/76852314-1d5dd980-689f-11ea-84a2-4db3132724d6.png)
-
-Ensure all three options are checked, then click `Save`:
-
-![homebridge-config-nginx-options-redirect](https://user-images.githubusercontent.com/3979615/76852370-42524c80-689f-11ea-80e9-df97edda7983.png)
-
-Nginx will now reload and all requests to `http://` will be redirected to `https://`.
-
-![homebridge-config-nginx-configured-success](https://user-images.githubusercontent.com/3979615/76852565-bd1b6780-689f-11ea-99a8-c93a01b5b1e3.png)
-
