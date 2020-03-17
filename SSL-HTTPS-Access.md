@@ -82,28 +82,17 @@ sudo certbot renew --dry-run
 
 ## Redirect HTTP to HTTPS
 
-> If you decide to setup Pi-Hole you will need to manually remove this file.
+> If you have enabled Pi-Hole you should attempt to redirect http to https using this method.
 
-> Replace `YOUR_DOMAIN_HERE` with the domain name you use to access Homebridge.
+To setup a redirect from `http://` to `https://` run the `homebridge-config` command and select `Nginx Options`:
 
-To setup a redirect from `http://` to `https://` create a new file:
+![homebridge-config-nginx-options](https://user-images.githubusercontent.com/3979615/76852314-1d5dd980-689f-11ea-84a2-4db3132724d6.png)
 
-`nano /etc/nginx/sites-enabled/YOUR_DOMAIN_HERE-redirect`
+Ensure all three options are checked, then click `Save`:
 
-This file should contain the following:
+![homebridge-config-nginx-options-redirect](https://user-images.githubusercontent.com/3979615/76852370-42524c80-689f-11ea-80e9-df97edda7983.png)
 
-```nginx
-server {
-    listen 80;                                   # http IPv4
-    listen [::]:80;                              # http IPv6
-    server_name YOUR_DOMAIN_HERE;                # replace YOUR_DOMAIN_HERE with your own domain name
-    return 301 https://$server_name$request_uri;
-}
-```
+Nginx will now reload and all requests to `http://` will be redirected to `https://`.
 
-Then reload Nginx using the following command:
-
-```
-nginx -s reload
-```
+![homebridge-config-nginx-configured-success](https://user-images.githubusercontent.com/3979615/76852565-bd1b6780-689f-11ea-99a8-c93a01b5b1e3.png)
 
