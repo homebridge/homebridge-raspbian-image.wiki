@@ -72,6 +72,26 @@ nginx -s reload
 
 If everything worked you should see no warnings from the reload command. You should now be able to access the Homebridge UI by connecting to `https://YOUR_DOMAIN_HERE`.
 
+## Redirect HTTP to HTTPS
 
+To setup a redirect from `http://` to `https://` create a new file:
 
+`nano /etc/nginx/sites-enabled/YOUR_DOMAIN_HERE-redirect`
+
+This file should contain the following:
+
+```nginx
+server {
+    listen 80;                                   # http IPv4
+    listen [::]:80;                              # http IPv6
+    server_name YOUR_DOMAIN_HERE;                # replace YOUR_DOMAIN_HERE with your own domain name
+    return 301 https://$server_name$request_uri;
+}
+```
+
+Then reload Nginx using the following command:
+
+```
+nginx -s reload
+```
 
