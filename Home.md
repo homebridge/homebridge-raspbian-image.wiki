@@ -19,7 +19,7 @@
 
 ## SSL / HTTPS
 
-* [[SSL HTTP Access]]
+* [[SSL HTTPS Access]]
 
 ## Useful Commands
 
