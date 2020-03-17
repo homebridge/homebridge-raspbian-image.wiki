@@ -26,6 +26,8 @@ sudo nginx -s reload
 
 > If you have Pi-Hole running on port 80 you will not be able to follow these instructions to install a valid certificate using Certbot.
 
+> We do not provide support for setting up CertBot. See https://certbot.eff.org/help/.
+
 Before you start make sure you have done the following:
 
 * Use your router to port forward requests from:
