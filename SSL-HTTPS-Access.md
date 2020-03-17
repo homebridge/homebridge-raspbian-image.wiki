@@ -84,6 +84,8 @@ sudo certbot renew --dry-run
 
 > If you decide to setup Pi-Hole you will need to manually remove this file.
 
+> Replace `YOUR_DOMAIN_HERE` with the domain name you use to access Homebridge.
+
 To setup a redirect from `http://` to `https://` create a new file:
 
 `nano /etc/nginx/sites-enabled/YOUR_DOMAIN_HERE-redirect`
