@@ -28,6 +28,16 @@
 | **Manage Homebridge Server**  | `sudo homebridge-config`                 |
 | **Manage Network Connections**| `sudo nmtui`                             |
 
+## Default Settings
+
+|                                         | Default Value                            |
+|-----------------------------------------|------------------------------------------|
+| **Default Hostname**                    | `homebridge.local`                       |
+| **Default SSH Username**                | `pi`                                     |
+| **Default SSH Password**                | `raspberry`                              |
+| **Default Homebridge UI Username**      | `admin`                                  |
+| **Default Homebridge UI Password**      | `admin`                                  |
+
 ## File Paths
 
 |                                      | Path                                        |
@@ -39,16 +49,6 @@
 | **Homebridge Nginx Config**          | `/etc/nginx/sites-enabled/homebridge.local` |
 | **Homebridge Nginx SSL Key**         | `/etc/nginx/ssl/homebridge.local.key`       |
 | **Homebridge Nginx SSL Cert**        | `/etc/nginx/ssl/homebridge.local.crt`       |
-
-## Default Settings
-
-|                                         | Default Value                            |
-|-----------------------------------------|------------------------------------------|
-| **Default Hostname**                    | `homebridge.local`                       |
-| **Default SSH Username**                | `pi`                                     |
-| **Default SSH Password**                | `raspberry`                              |
-| **Default Homebridge UI Username**      | `admin`                                  |
-| **Default Homebridge UI Password**      | `admin`                                  |
 
 ## Default Ports
 
