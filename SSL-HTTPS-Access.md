@@ -72,6 +72,12 @@ nginx -s reload
 
 If everything worked you should see no warnings from the reload command. You should now be able to access the Homebridge UI by connecting to `https://YOUR_DOMAIN_HERE`.
 
+The Certbot packages on your system come with a cron job or systemd timer that will renew your certificates automatically before they expire. You will not need to run Certbot again, unless you change your configuration. You can test automatic renewal for your certificates by running this command:
+
+```
+sudo certbot renew --dry-run
+```
+
 ## Redirect HTTP to HTTPS
 
 > If you decide to setup Pi-Hole you will need to manually remove this file.
