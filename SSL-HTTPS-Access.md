@@ -6,7 +6,7 @@ Secure HTTPS access for the Homebridge UI is enabled by default. The certificate
 
 > If you have already enabled Pi-Hole you should attempt to redirect http to https using this method.
 
-To setup a redirect from `http://` to `https://` run `sudo homebridge-config` command and select `Nginx Options`:
+To setup a redirect from *http://* to *https://* run `sudo homebridge-config` command and select `Nginx Options`:
 
 ![homebridge-config-nginx-options](https://user-images.githubusercontent.com/3979615/76852314-1d5dd980-689f-11ea-84a2-4db3132724d6.png)
 
