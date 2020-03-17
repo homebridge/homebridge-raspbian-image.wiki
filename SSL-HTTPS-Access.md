@@ -30,7 +30,7 @@ Before you start make sure you have done the following:
 
 * Use your router to port forward requests from:
   * `80` -> `<Raspberry Pi IP>:80`
-  * `442` -> `<Raspberry Pi IP>:442`
+  * `443` -> `<Raspberry Pi IP>:443`
 * Setup your domain name DNS to point to your public IP address
 
 Install Certbot:
