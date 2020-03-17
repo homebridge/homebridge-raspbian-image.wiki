@@ -30,12 +30,12 @@
 
 ## File Paths
 
-|                               | Path                                     |
-|-------------------------------|------------------------------------------|
-| **Config File Path**          | `/var/lib/homebridge/config.json`        |
-| **Storage Path**              | `/var/lib/homebridge`                    |
-| **Systemd Service File**      | `/etc/systemd/system/homebridge.service` |
-| **Systemd Env File**          | `/etc/default/homebridge`                |
+|                                      | Path                                     |
+|--------------------------------------|------------------------------------------|
+| **Homebridge Config File**           | `/var/lib/homebridge/config.json`        |
+| **Homebridge Storage Folder**        | `/var/lib/homebridge`                    |
+| **Homebridge Systemd Service File**  | `/etc/systemd/system/homebridge.service` |
+| **Homebridge Systemd Env File**      | `/etc/default/homebridge`                |
 
 ## Default Settings
 
