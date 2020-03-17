@@ -2,6 +2,18 @@ Secure HTTPS access for the Homebridge UI is enabled by default. The certificate
 
 * `https://<your ip or homebridge.local>`
 
+## Default SSL Config
+
+The self-signed SSL/TLS certificate and private key are generated on your device the first time you boot the [Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image).
+
+SSL is handled by Nginx. The config and SSL certificate paths are below:
+
+|                                      | Path                                        |
+|--------------------------------------|---------------------------------------------|
+| **Homebridge Nginx Config**          | `/etc/nginx/sites-enabled/homebridge.local` |
+| **Homebridge Nginx SSL Key**         | `/etc/nginx/ssl/homebridge.local.key`       |
+| **Homebridge Nginx SSL Cert**        | `/etc/nginx/ssl/homebridge.local.crt`       |
+
 ## Redirect HTTP to HTTPS
 
 > If you have already enabled Pi-Hole you should attempt to redirect http to https using this method.
@@ -17,18 +29,6 @@ Ensure all three options are checked, then click `Save`:
 Nginx will now reload and all requests to `http://` will be redirected to `https://`.
 
 ![homebridge-config-nginx-configured-success](https://user-images.githubusercontent.com/3979615/76852565-bd1b6780-689f-11ea-99a8-c93a01b5b1e3.png)
-
-## Default SSL Config
-
-The self-signed SSL/TLS certificate and private key are generated on your device the first time you boot the [Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image).
-
-SSL is handled by Nginx. The config and SSL certificate paths are below:
-
-|                                      | Path                                        |
-|--------------------------------------|---------------------------------------------|
-| **Homebridge Nginx Config**          | `/etc/nginx/sites-enabled/homebridge.local` |
-| **Homebridge Nginx SSL Key**         | `/etc/nginx/ssl/homebridge.local.key`       |
-| **Homebridge Nginx SSL Cert**        | `/etc/nginx/ssl/homebridge.local.crt`       |
 
 ## Custom SSL Cerfificate
 
