@@ -16,7 +16,7 @@ SSL is handled by Nginx. The config and SSL certificate paths are below:
 
 ## Redirect HTTP to HTTPS
 
-> If you have already enabled Pi-Hole you should attempt to redirect http to https using this method.
+> If you have already enabled Pi-Hole you should not attempt to redirect http to https using this method.
 
 To setup a redirect from *http://* to *https://* run `sudo homebridge-config` command and select `Nginx Options`:
 
