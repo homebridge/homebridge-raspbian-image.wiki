@@ -19,7 +19,7 @@
 
 ## SSL / HTTPS
 
-* [[Homebridge UI SSL/HTTPS Access]]
+* [[Homebridge UI SSL HTTPS Access|SSL HTTPS Access]]
 
 ## Useful Commands
 
