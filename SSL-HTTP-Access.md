@@ -2,4 +2,4 @@ Secure HTTPS access for the Homebridge UI is enabled by default. The certificate
 
 * `https://<your ip or homebridge.local>`
 
-The SSL certificate and private key are generated on your device the first time you boot the [Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image).
+The SSL/TLS certificate and private key are generated on your device the first time you boot the [Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image).
