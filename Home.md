@@ -16,3 +16,33 @@
 ## Node.js
 
 * [How To Update Node.js](https://github.com/homebridge/homebridge-raspbian-image#updating-nodejs)
+
+## Useful Commands
+
+| Action                        | Command                                  |
+|-------------------------------|------------------------------------------|
+| **Restart Command**           | `sudo hb-service restart`                |
+| **Stop Command**              | `sudo hb-service stop`                   |
+| **Start Command**             | `sudo hb-service start`                  |
+| **View Logs Command**         | `sudo hb-service logs`                   |
+| **Manage Homebridge Server**  | `sudo homebridge-config`                 |
+| **Manage Network Connections**| `sudo nmtui`                             |
+
+## File Paths
+
+|                               | Path                                     |
+|-------------------------------|------------------------------------------|
+| **Config File Path**          | `/var/lib/homebridge/config.json`        |
+| **Storage Path**              | `/var/lib/homebridge`                    |
+| **Systemd Service File**      | `/etc/systemd/system/homebridge.service` |
+| **Systemd Env File**          | `/etc/default/homebridge`                |
+
+## Default Settings
+
+|                                         | Default Value                            |
+|-----------------------------------------|------------------------------------------|
+| **Default Hostname**                    | `homebridge.local`                       |
+| **Default SSH Username**                | `pi`                                     |
+| **Default SSH Password**                | `raspberry`                              |
+| **Default Homebridge UI Username**      | `admin`                                  |
+| **Default Homebridge UI Password**      | `admin`                                  |
