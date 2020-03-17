@@ -82,7 +82,7 @@ sudo certbot renew --dry-run
 
 ## Redirect HTTP to HTTPS
 
-> If you have enabled Pi-Hole you should attempt to redirect http to https using this method.
+> If you have already enabled Pi-Hole you should attempt to redirect http to https using this method.
 
 To setup a redirect from `http://` to `https://` run the `homebridge-config` command and select `Nginx Options`:
 
