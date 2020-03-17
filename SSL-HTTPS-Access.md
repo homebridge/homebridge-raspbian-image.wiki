@@ -3,3 +3,11 @@ Secure HTTPS access for the Homebridge UI is enabled by default. The certificate
 * `https://<your ip or homebridge.local>`
 
 The SSL/TLS certificate and private key are generated on your device the first time you boot the [Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image).
+
+SSL is handled by Nginx, the config and SSL paths are below:
+
+|                                      | Path                                        |
+|--------------------------------------|---------------------------------------------|
+| **Homebridge Nginx Config**          | `/etc/nginx/sites-enabled/homebridge.local` |
+| **Homebridge Nginx SSL Key**         | `/etc/nginx/ssl/homebridge.local.key`       |
+| **Homebridge Nginx SSL Cert**        | `/etc/nginx/ssl/homebridge.local.crt`       |
