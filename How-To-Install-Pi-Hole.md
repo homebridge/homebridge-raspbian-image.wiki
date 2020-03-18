@@ -1,4 +1,4 @@
-If you have a Raspberry Pi running the Homebridge Raspberry Pi you can easily install Pi-Hole using the `homebridge-config` command.
+If you have a Raspberry Pi running the Homebridge Raspberry Pi image you can easily install Pi-Hole using the `homebridge-config` command.
 
 **You should not install Pi-Hole using the Homebridge UI web terminal unless you are connected via https:// or port 8581!**
 
