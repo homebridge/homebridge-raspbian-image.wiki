@@ -96,4 +96,4 @@ The Certbot packages on your system come with a cron job or systemd timer that w
 sudo certbot renew --dry-run
 ```
 
-You can now setup a [Redirect from HTTP to HTTPS](#redirect-http-to-https).
+You can now setup a [redirect from HTTP to HTTPS](#redirect-http-to-https).
