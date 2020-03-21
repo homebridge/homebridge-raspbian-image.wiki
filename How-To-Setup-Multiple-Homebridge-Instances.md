@@ -2,6 +2,8 @@ Some users like to run multiple instances of Homebridge for various reasons. Add
 
 ## Before You Start
 
+> These instructions are for users of the *Homebridge Raspbian Image* only. For generic instructions see the [hb-service wiki](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command#multiple-instances). 
+
 Make sure you have the following information:
 
 * **Service Name:** A unique service name for your additional instance, this must not contain spaces or special characters. The default Homebridge instance uses the name `homebridge` so you must not use this as the name for additional instances you create.
