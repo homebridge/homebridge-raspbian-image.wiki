@@ -1,8 +1,8 @@
 Some users like to run multiple instances of Homebridge for various reasons. Adding additional instances of Homebridge when running the [Homebridge Raspbian Image](https://github.com/homebridge/homebridge-raspbian-image) is quick and simple thanks to the included [`hb-service`](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command) command.
 
-## Before You Start
-
 > These instructions are for users of the *Homebridge Raspbian Image* only. For generic instructions see the [hb-service wiki](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command#multiple-instances). 
+
+## Before You Start
 
 Make sure you have the following information:
 
