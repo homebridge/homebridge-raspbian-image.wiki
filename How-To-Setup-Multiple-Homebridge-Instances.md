@@ -49,7 +49,7 @@ The Homebridge `config.json` is located under `/var/lib/<service-name>`.
 
 To remove additional instances run:
 
-> Warning: Failing to provide the `--service-name` option will uninstall the default Homebridge instance.
+> Warning: Failing to provide the `--service-name` option will remove the default Homebridge instance.
 
 ```
 sudo hb-service uninstall --service-name homebridge-two
