@@ -29,7 +29,7 @@
 | **Stop Command**              | `sudo hb-service stop`                   |
 | **Start Command**             | `sudo hb-service start`                  |
 | **View Logs Command**         | `sudo hb-service logs`                   |
-| **Manage Homebridge Server**  | `sudo homebridge-config`                 |
+| **Manage Homebridge Server**  | `sudo hb-config`                 |
 | **Manage Network Connections**| `sudo nmtui`                             |
 
 ## Default Settings

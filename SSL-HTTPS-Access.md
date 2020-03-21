@@ -18,17 +18,17 @@ SSL is handled by Nginx. The config and SSL certificate paths are below:
 
 > If you have already enabled Pi-Hole you should not attempt to redirect http to https using this method.
 
-To setup a redirect from *http://* to *https://* run `sudo homebridge-config` command and select `Nginx Options`:
+To setup a redirect from *http://* to *https://* run `sudo hb-config` command and select `Nginx Options`:
 
-![homebridge-config-nginx-options](https://user-images.githubusercontent.com/3979615/76852314-1d5dd980-689f-11ea-84a2-4db3132724d6.png)
+![hb-config-nginx-options](https://user-images.githubusercontent.com/3979615/76852314-1d5dd980-689f-11ea-84a2-4db3132724d6.png)
 
 Ensure all three options are checked, then click `Save`:
 
-![homebridge-config-nginx-options-redirect](https://user-images.githubusercontent.com/3979615/76852370-42524c80-689f-11ea-80e9-df97edda7983.png)
+![hb-config-nginx-options-redirect](https://user-images.githubusercontent.com/3979615/76852370-42524c80-689f-11ea-80e9-df97edda7983.png)
 
 Nginx will now reload and all requests to `http://` will be redirected to `https://`.
 
-![homebridge-config-nginx-configured-success](https://user-images.githubusercontent.com/3979615/76852565-bd1b6780-689f-11ea-99a8-c93a01b5b1e3.png)
+![hb-config-nginx-configured-success](https://user-images.githubusercontent.com/3979615/76852565-bd1b6780-689f-11ea-99a8-c93a01b5b1e3.png)
 
 ## Custom SSL Cerfificate
 
