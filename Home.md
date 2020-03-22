@@ -21,7 +21,7 @@
 
 * [[How To Access Homebridge UI via SSL/HTTPS|SSL HTTPS Access]]
 
-## Multiple Instances
+## Multiple Homebridge Instances
 
 * [[How To Setup Multiple Homebridge Instances]]
 
