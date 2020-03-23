@@ -25,9 +25,10 @@ Since the *Homebridge Raspberry Pi Image* image is running Raspbian Linux, if yo
 
 * [[How To Access Homebridge UI via SSL/HTTPS|SSL HTTPS Access]]
 
-## Multiple Homebridge Instances
+## Homebridge Instances
 
 * [[How To Setup Multiple Homebridge Instances]]
+* [[How To Enable Debug or Insecure Mode]]
 
 ## Useful Commands
 
