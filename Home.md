@@ -1,13 +1,17 @@
+The *Homebridge Raspberry Pi Image* image is built on Raspbian Lite and is intended to be used as a "headless" server, meaning there is no need to connect a monitor, keyboard or mouse to your device.
+
+Since the *Homebridge Raspberry Pi Image* image is running Raspbian Linux, if you are trying to figure out how to do something that is not Homebridge specific, you should search for instructions related to recent versions of Raspbian Linux elsewhere. The Homebridge project team does not provide support issues that may arise while installing third party software.
+
+## SSH Access
+
+* [[How To Connect Via SSH]]
+
 ## Networking
 
 * [How To Setup WiFi](https://github.com/homebridge/homebridge-raspbian-image#wifi-setup)
 * [[How To Find IP Address]]
 * [[How To Set A Static IP Address]]
 * [[How To Reset WiFi]]
-
-## SSH Access
-
-* [[How To Connect Via SSH]]
 
 ## Third Party Apps
 
