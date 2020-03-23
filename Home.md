@@ -27,8 +27,8 @@ Since the *Homebridge Raspberry Pi Image* image is running Raspbian Linux, if yo
 
 ## Homebridge Instances
 
-* [[How To Setup Multiple Homebridge Instances]]
 * [[How To Enable Debug or Insecure Mode]]
+* [[How To Setup Multiple Homebridge Instances]]
 
 ## Useful Commands
 
