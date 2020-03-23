@@ -12,7 +12,7 @@ The *Homebridge Raspberry Pi Image* can run on all generations of Raspberry Pi t
 
 ## WiFi Dongles
 
-For devices that do not have built in WiFi, some dongles may work, but are not officially supported by this project.
+For devices that do not have built in WiFi, certain dongles / adapters may work, but these are not officially supported by this project.
 
 WiFi Connect has been successfully tested using the following WiFi dongles:
 
