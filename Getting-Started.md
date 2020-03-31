@@ -75,7 +75,7 @@ Once you've found your IP address, login to the web interface by going to `http:
 2. Tap the Home tab, then tap <img src="https://user-images.githubusercontent.com/3979615/78010869-9aed1380-738e-11ea-9644-9f46b3633026.png" height="16.42px">.
 3. Tap Add Accessory, then scan the QR code shown in the Homebridge UI.
 
-Your bridge does not have any accessories yet, so you may receive a message letting you know the bridge contains no accessories, this is ok, as you add plugins they will show up in the Home app without the need to pair again (except for Cameras and TVs).
+Your bridge does not have any accessories yet, so you may receive a message saying *Additional Set-up Required*, this is ok, as you add plugins they will show up in the Home app without the need to pair again (except for Cameras and TVs).
 
 <p align="center">
   <img width="600px" src="https://user-images.githubusercontent.com/3979615/71886653-b16d3f80-3190-11ea-9ff8-49dc4ae4fff0.png">
