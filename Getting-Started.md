@@ -1,3 +1,13 @@
+This guide provides step-by-step instructions to show you how to use the [Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image) to setup Homebridge on your device.
+
+## Prerequisites
+
+Before getting started, make sure you have the following:
+
+* One of the [supported Raspberry Pi Model](https://github.com/homebridge/homebridge-raspbian-image/wiki/Supported-Raspberry-Pi-Models)
+* An 4GB or larger SD card (Class 10 40Mb/s or faster is recommended)
+* A Windows, macOS or Linux computer with an SD card reader
+
 ## Step 1: Download
 
 Downloading the *Homebridge Raspberry Pi Image* is completely free (no sign up required).
