@@ -2,6 +2,10 @@ The *Homebridge Raspberry Pi Image* image is built on Raspbian Lite and is inten
 
 Since the *Homebridge Raspberry Pi Image* image is running Raspbian Linux, if you are trying to figure out how to do something that is not Homebridge specific, you should search for instructions related to recent versions of Raspbian Linux elsewhere. The Homebridge project team does not provide support for issues that may arise while installing third party software.
 
+## Quick Start Guide
+
+* [[Getting Started]]
+
 ## SSH Access
 
 * [[How To Connect Via SSH]]
