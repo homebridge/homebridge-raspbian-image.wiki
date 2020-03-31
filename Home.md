@@ -78,3 +78,4 @@ These are the ports that are open / in use on a standard, unmodified installatio
 | **HTTPS Nginx -> Homebridge Web UI**  | 443                                            |
 | **HTTP Homebridge Web UI**            | 8581                                           |
 | **Homebridge**                        | 51000-52000 (randomly assigned on first boot)  |
+| **Bonjour**                           | 5353/udp
