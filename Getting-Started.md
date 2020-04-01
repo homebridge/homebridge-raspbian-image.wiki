@@ -95,6 +95,6 @@ Once you have finished configuring your plugin, click the restart button <img sr
 
 ## Further Information
 
-The *Homebridge Raspberry Pi Image* wiki contains detailed information and instructions on how to further customise your install:
+The *Homebridge Raspberry Pi Image* wiki contains detailed information about your setup and instructions on how to further customise your install:
 
 https://github.com/homebridge/homebridge-raspbian-image/wiki
