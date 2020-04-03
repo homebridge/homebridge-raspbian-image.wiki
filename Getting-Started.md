@@ -5,7 +5,7 @@ This guide provides step-by-step instructions to show you how to use the [Homebr
 Before getting started, make sure you have the following:
 
 * One of the [supported Raspberry Pi Models](https://github.com/homebridge/homebridge-raspbian-image/wiki/Supported-Raspberry-Pi-Models)
-* An 4GB or larger SD card (Class 10 40Mb/s or faster is recommended)
+* A 4GB or larger SD card (Class 10 40Mb/s or faster is recommended)
 * A Windows, macOS or Linux computer with an SD card reader
 
 ## Step 1: Download
