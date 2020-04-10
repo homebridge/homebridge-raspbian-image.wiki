@@ -6,7 +6,7 @@ Before getting started, make sure you have the following:
 
 * One of the [supported Raspberry Pi Models](https://github.com/homebridge/homebridge-raspbian-image/wiki/Supported-Raspberry-Pi-Models)
 * A 4GB or larger SD card (Class 10 40Mb/s or faster is recommended)
-* A Windows, macOS or Linux computer with an SD card reader
+* A Windows, macOS, or Linux computer with an SD card reader
 
 ## Step 1: Download
 
@@ -23,7 +23,7 @@ Downloading the *Homebridge Raspberry Pi Image* is completely free (no sign up r
 The easiest way to flash the *Homebridge Raspberry Pi Image* to your SD card is to use [Etcher](https://www.balena.io/etcher/). 
 
 1. Download and install the latest version of [Etcher](https://www.balena.io/etcher/).
-2. Open Etcher and select the `Homebridge-Raspbian-v0.0.0.zip` file you have [downloaded](https://github.com/homebridge/homebridge-raspbian-image/releases/latest). There is no need to extract the `.zip` file first.
+2. Open Etcher and select the `Homebridge-Raspbian-vX.X.X.zip` file you have [downloaded](https://github.com/homebridge/homebridge-raspbian-image/releases/latest). There is no need to extract the `.zip` file first.
 3. Choose the drive your SD card has been inserted into.
 4. Click Flash.
 
