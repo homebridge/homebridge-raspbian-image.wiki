@@ -33,6 +33,7 @@ Since the *Homebridge Raspberry Pi Image* image is running Raspbian Linux, if yo
 
 * [[How To Enable Debug or Insecure Mode]]
 * [[How To Setup Multiple Homebridge Instances]]
+* [How to Backup and Restore Homebridge](https://github.com/homebridge/homebridge/wiki/Backup-and-Restore)
 
 ## Useful Commands
 
