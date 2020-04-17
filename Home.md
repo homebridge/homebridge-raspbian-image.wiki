@@ -6,6 +6,14 @@ Since the *Homebridge Raspberry Pi Image* image is running Raspbian Linux, if yo
 
 * [[Getting Started]]
 
+## Homebridge Help
+
+*The [Homebridge Wiki](https://github.com/homebridge/homebridge/wiki) contains more generic Homebridge information and help articles.*
+
+* [How to Add / Remove Homebidge from HomeKit](https://github.com/homebridge/homebridge/wiki/Connecting-Homebridge-To-HomeKit)
+* [Homebridge Config JSON Explained](https://github.com/homebridge/homebridge/wiki/Homebridge-Config-JSON-Explained)
+* [How To Backup / Restore Homebridge](https://github.com/homebridge/homebridge/wiki/Backup-and-Restore)
+
 ## SSH Access
 
 * [[How To Connect Via SSH]]
