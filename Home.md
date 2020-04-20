@@ -33,7 +33,7 @@ Since the *Homebridge Raspberry Pi Image* image is running Raspbian Linux, if yo
 
 *The [Homebridge Wiki](https://github.com/homebridge/homebridge/wiki) contains more generic Homebridge information and help articles.*
 
-* [How to Add / Remove Homebidge from HomeKit](https://github.com/homebridge/homebridge/wiki/Connecting-Homebridge-To-HomeKit)
+* [How to Add / Remove Homebridge from HomeKit](https://github.com/homebridge/homebridge/wiki/Connecting-Homebridge-To-HomeKit)
 * [Homebridge Config JSON Explained](https://github.com/homebridge/homebridge/wiki/Homebridge-Config-JSON-Explained)
 * [[How To Enable Debug or Insecure Mode]]
 * [[How To Setup Multiple Homebridge Instances]]
