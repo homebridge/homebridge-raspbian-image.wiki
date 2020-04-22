@@ -12,6 +12,8 @@ Since the *Homebridge Raspberry Pi Image* image is running Raspbian Linux, if yo
 
 ## Networking
 
+The Homebridge Raspberry Pi Image uses [NetworkManager](https://help.ubuntu.com/community/NetworkManager) to manage network connections.
+
 * [How To Setup WiFi](https://github.com/homebridge/homebridge-raspbian-image#wifi-setup)
 * [[How To Find IP Address]]
 * [[How To Set A Static IP Address]]
