@@ -41,7 +41,7 @@ Once you have logged into the Homebridge UI, proceed to the next step below, the
 
 ## Complete
 
-Check the Homebridge logs to ensure all your plugins are operating correctly. You should now be able to control your all your devices from HomeKit.
+Check the Homebridge logs to ensure all your plugins are operating correctly. You should now be able to control all your devices from HomeKit.
 
 ## Connection Issues After Restoring
 
