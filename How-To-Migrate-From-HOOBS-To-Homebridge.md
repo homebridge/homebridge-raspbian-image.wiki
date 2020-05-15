@@ -1,6 +1,6 @@
 The *[Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image)* allows you to easily migrate your existing HOOBS system to Homebridge.
 
-This migration will allow you to retain all your existing plugins, accessories, automations and HomeKit pairings.
+This migration will allow you to retain all your existing plugins, config, accessories, automations and HomeKit pairings.
 
 ## Prerequisites
 
