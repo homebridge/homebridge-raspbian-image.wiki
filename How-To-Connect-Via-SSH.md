@@ -12,6 +12,6 @@ See the following guides for using SSH with the OS on your computer or device:
 * [iOS](https://www.raspberrypi.org/documentation/remote-access/ssh/ios.md)
 * [Android](https://www.raspberrypi.org/documentation/remote-access/ssh/android.md)
 
-You can also use the `scp` command to copy files from your local computer to your Homebridge Raspberry Pi:
+You can also use the `scp` command to copy files from your local computer to your Homebridge Raspberry Pi over a secure ssh connection:
 
 https://www.raspberrypi.org/documentation/remote-access/ssh/scp.md
