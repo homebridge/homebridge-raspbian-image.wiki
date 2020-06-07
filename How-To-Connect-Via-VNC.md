@@ -12,6 +12,8 @@ This will bring up this screen, select `Extra Packages`:
 
 ![hb-config-home](https://user-images.githubusercontent.com/3979615/76748581-22ebee80-67cf-11ea-9f56-3fd2397ec641.png)
 
+Choose the **RealVNC Server** option:
+
 > If you don't see the `RealVNC Server` option you may need to update hb-config. You can do this by selecting Update on the previous screen.
 
 ![hb-config-extra-packages-real-vnc](https://user-images.githubusercontent.com/3979615/83963519-136dd480-a8ea-11ea-8f1f-eb0af320e7fd.png)
