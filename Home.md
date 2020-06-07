@@ -22,6 +22,7 @@ The Homebridge Raspberry Pi Image uses [NetworkManager](https://help.ubuntu.com/
 ## Third Party Apps
 
 * [[How To Install Pi Hole]]
+* [[How To install deCONZ for ConBee or RaspBee]]
 
 ## Node.js
 
