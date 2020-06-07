@@ -51,3 +51,6 @@ sudo apt update
 sudo apt -y install chromium-browser
 ```
 
+## Further Reading
+
+See https://www.raspberrypi.org/documentation/remote-access/vnc/
