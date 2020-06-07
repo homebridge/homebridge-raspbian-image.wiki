@@ -26,7 +26,9 @@ The Raspbian OS Desktop and RealVNC server will now be installed and configured.
 
 ## Connect With RealVNC Viewer
 
-Download and install [RealVNC Viewer](https://www.realvnc.com/download/viewer/). Once installed enter the hostname or ip address of your Raspberry Pi plus the port `5912`. For example: `homebridge.local:5912`.
+Download and install [RealVNC Viewer](https://www.realvnc.com/download/viewer/). Once installed enter the hostname or ip address of your Raspberry Pi plus the port `5912`.
+
+For example: `homebridge.local:5912`.
 
 ![hb-config-vnc-connect-real-vnc](https://user-images.githubusercontent.com/3979615/83963595-9bec7500-a8ea-11ea-9d5d-4c3a367aeb48.png)
 
@@ -40,5 +42,12 @@ Once connected you will see the Raspbian Desktop:
 
 ![hb-config-vnc-connect-real-vnc-desktop](https://user-images.githubusercontent.com/3979615/83963731-7613a000-a8eb-11ea-9dee-9c08821bf450.png)
 
+## Install Chromium Web Browser
 
+Raspbian Lite does not come with a web browser, if you need one, you can install the Chromium browser by entering the following commands at the terminal:
+
+```
+sudo apt update
+sudo apt -y install chromium-browser
+```
 
