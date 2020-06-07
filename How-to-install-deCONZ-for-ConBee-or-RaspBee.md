@@ -51,4 +51,4 @@ See https://phoscon.de/en/raspbee2/install#raspbian for further information.
 
 ## Connect to Phoscon
 
-You can now configure deCONZ using the Phoscon web app by going to http://homebridge.local:5430 or http://phoscon.de/pwa/.
+You can now configure deCONZ using the Phoscon web app by going to http://homebridge.local:4530 or http://phoscon.de/pwa/.
