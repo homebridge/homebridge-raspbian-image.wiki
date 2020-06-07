@@ -54,3 +54,7 @@ See https://phoscon.de/en/raspbee2/install#raspbian for further information.
 You can now configure deCONZ using the Phoscon web app by going to http://homebridge.local:4530 or http://phoscon.de/pwa/.
 
 Note that the default Phoscon port is `4530`.
+
+## Connect Homebridge
+
+You can now use the [homebridge-hue](https://github.com/ebaauw/homebridge-hue) plugin to expose devices to Homebridge and HomeKit.
