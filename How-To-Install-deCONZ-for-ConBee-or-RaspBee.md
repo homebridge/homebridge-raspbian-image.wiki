@@ -14,7 +14,7 @@ This will bring up this screen, select `Extra Packages`:
 
 Select `deCONZ / Phoscon`:
 
-> If you don't see `deCONZ / Phoscon` option you may need to update `hb-config`. You can do this by selecting `Update` on the previous screen.
+> If you don't see the `deCONZ / Phoscon` option you may need to update `hb-config`. You can do this by selecting `Update` on the previous screen.
 
 ![hb-config-install-deconz](https://user-images.githubusercontent.com/3979615/83961533-68541f80-a8d7-11ea-8f5b-49987dc55bae.png)
 
