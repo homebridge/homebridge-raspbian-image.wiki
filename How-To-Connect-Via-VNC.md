@@ -34,7 +34,9 @@ For example: `homebridge.local:5912`.
 
 ![hb-config-vnc-connect-real-vnc](https://user-images.githubusercontent.com/3979615/83963595-9bec7500-a8ea-11ea-9d5d-4c3a367aeb48.png)
 
-Accept the warning that may appear, then enter your `pi` user credentials, these are the same credentials you would use to SSH into your Raspberry Pi. The default username is `pi` with password `raspberry`.
+Accept the warning that may appear, then enter your `pi` user credentials, these are the same credentials you would use to SSH into your Raspberry Pi. 
+
+The default username is `pi` with password `raspberry`.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/3979615/83963639-ef5ec300-a8ea-11ea-8fb7-363d3fcff9da.png" alt="hb-config-vnc-connect-real-vnc-credentials" width="500px">
