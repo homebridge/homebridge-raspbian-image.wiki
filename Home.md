@@ -6,9 +6,10 @@ Since the *Homebridge Raspberry Pi Image* is running Raspbian Linux, if you are 
 
 * [[Getting Started]]
 
-## SSH Access
+## SSH / VNC Access
 
 * [[How To Connect Via SSH]]
+* [[How To Connect Via VNC]]
 
 ## Networking
 
