@@ -77,7 +77,7 @@ Now you can launch the deCONZ GUI by running (this is case sensative):
 deCONZ
 ```
 
-Once you have finished make sure you start the background deCONZ service again:
+Once you have finished, make sure you start the background deCONZ service again:
 
 ```
 sudo systemctl start deconz
