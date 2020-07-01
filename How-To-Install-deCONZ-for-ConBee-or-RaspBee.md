@@ -59,10 +59,16 @@ Note that the default Phoscon port is `4530`.
 
 You can now use the [homebridge-hue](https://github.com/ebaauw/homebridge-hue) plugin to expose devices to Homebridge and HomeKit.
 
-In the `hosts` section of the `homebridge-hue` config you can enter:
+Example `homebridge-hue` config:
 
-```
-127.0.0.1:4530
+```json
+{
+    "name": "Hue",
+    "hosts": [
+        "127.0.0.1:4532"
+    ],
+    "platform": "Hue"
+}
 ```
 
 ## Optional: Access deCONZ GUI
