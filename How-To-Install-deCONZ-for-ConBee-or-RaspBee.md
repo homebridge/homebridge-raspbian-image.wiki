@@ -59,6 +59,12 @@ Note that the default Phoscon port is `4530`.
 
 You can now use the [homebridge-hue](https://github.com/ebaauw/homebridge-hue) plugin to expose devices to Homebridge and HomeKit.
 
+In the `hosts` section you can enter:
+
+```
+127.0.0.1:4530
+```
+
 ## Optional: Access deCONZ GUI
 
 If you need to access the deCONZ GUI to perform more advanced options that are not available via Phoscon, you will need to enable and connect to your Raspberry Pi using VNC.
