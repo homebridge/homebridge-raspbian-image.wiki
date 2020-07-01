@@ -65,7 +65,7 @@ Example `homebridge-hue` config:
 {
     "name": "Hue",
     "hosts": [
-        "127.0.0.1:4532"
+        "127.0.0.1: 4530"
     ],
     "platform": "Hue"
 }
