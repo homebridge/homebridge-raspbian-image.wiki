@@ -1,4 +1,4 @@
-The Homebridge **Debug Mode**, **Insecure Mode** and **Remove Orphans** modes can be set using the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x).
+The Homebridge **Debug Mode**, **Insecure Mode** and **Keep Orphans** modes can be set using the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x).
 
 To access these options select `Homebridge Settings` from the drop down menu in the top right of the screen.
 
