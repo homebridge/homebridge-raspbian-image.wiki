@@ -19,6 +19,7 @@ The Homebridge Raspberry Pi Image uses [NetworkManager](https://help.ubuntu.com/
 * [[How To Find IP Address]]
 * [[How To Set A Static IP Address]]
 * [[How To Reset WiFi]]
+* [[How To Disable WiFi Setup Portal]]
 
 ## Third Party Apps
 
