@@ -1,4 +1,4 @@
-The *[Homebridge](https://github.com/homebridge/homebridge-raspbian-image)* allows you to easily migrate your existing HOOBS system to Homebridge.
+The *[Homebridge](https://github.com/homebridge/homebridge)* allows you to easily migrate your existing HOOBS system to Homebridge.
 
 This migration will allow you to retain all your existing plugins, config, accessories, automations and HomeKit pairings.
 
