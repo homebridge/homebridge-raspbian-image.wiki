@@ -2,13 +2,13 @@ The *[Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-ra
 
 This migration will allow you to retain all your existing plugins, config, accessories, automations and HomeKit pairings.
 
-**💡 You can migrate a HOOBS instance on running on any platform (HOOBS Box, macOS, Docker, Linux etc.) to Homebridge [on the platform of your choice](https://github.com/homebridge/homebridge/wiki).**
 
 ## Prerequisites
 
 Before getting started, make sure you have the following:
 
-* A HOOBS instance running HOOBS v3.1.27 or later. This does not necessarily have to be HOOBS running on a Raspberry Pi, any supported platform is fine. 
+* A HOOBS instance running HOOBS v3.1.27 or later. This does not necessarily have to be HOOBS running on a Raspberry Pi, any supported platform is fine.
+* **:bulb: You can migrate a HOOBS instance on running on any platform (HOOBS Box, macOS, Docker, Linux etc.) to Homebridge [on the platform of your choice](https://github.com/homebridge/homebridge/wiki).**
 
 ## Step 1: Create HOOBS Backup
 
