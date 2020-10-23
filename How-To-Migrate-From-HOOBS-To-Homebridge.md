@@ -2,6 +2,8 @@ The *[Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-ra
 
 This migration will allow you to retain all your existing plugins, config, accessories, automations and HomeKit pairings.
 
+**💡 You can migrate a HOOBS instance on any platform (macOS, Docker, Linux etc.) to Homebridge on [any supported platform](https://github.com/homebridge/homebridge/wiki).**
+
 ## Prerequisites
 
 Before getting started, make sure you have the following:
@@ -23,7 +25,7 @@ Now that you have created a backup of your system, you can flash the Homebridge 
 
 Follow our [Getting Started](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started) guide for instructions on how to flash the image and connect the Pi to your local network.
 
-Alternatively, you can setup Homebridge on any [supported platform](https://github.com/homebridge/homebridge/wiki) manually.
+Alternatively, you can setup Homebridge on any [supported platform](https://github.com/homebridge/homebridge/wiki) manually, just make sure you have stopped and removed any existing HOOBS services.
 
 Once you have logged into the Homebridge UI, proceed to the next step below, there is no need to pair the fresh Homebridge instance with HomeKit as we are about to replace this with your setup from the HOOBS backup.
 
