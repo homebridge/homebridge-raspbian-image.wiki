@@ -1,4 +1,4 @@
-If you have a Raspberry Pi running the Homebridge Raspberry Pi image you can easily install deCONZ / Phoscon using the `hb-config` command. This guide will show you how to install deCONZ in a way that does not conflict with any existing Homebride services.
+If you have a Raspberry Pi running the Homebridge Raspberry Pi image you can easily install deCONZ / Phoscon using the `hb-config` command. This guide will show you how to install deCONZ in a way that does not conflict with any existing Homebridge services.
 
 Ensure your [ConBee I](https://phoscon.de/en/conbee), [ConBee II](https://phoscon.de/en/conbee2), [RasBee I](https://phoscon.de/en/raspbee), or [RasBee II](https://phoscon.de/en/raspbee2) device is plugged in and you have restarted your Raspberry Pi.
 
