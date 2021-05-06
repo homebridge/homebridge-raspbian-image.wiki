@@ -8,30 +8,39 @@ Before getting started, make sure you have the following:
 * A 4GB or larger SD card (Class 10 40Mb/s or faster is recommended)
 * A Windows, macOS, or Linux computer with an SD card reader
 
-## Step 1: Download
+## Step 1: Download and Flash to SD Card
 
-Downloading the *Homebridge Raspberry Pi Image* is completely free (no sign up required).
+The *Homebridge Raspberry Pi Image* is completely free (no sign up required).
 
-<span align="center">
-  
-### [Download Latest Version](https://github.com/homebridge/homebridge-raspbian-image/releases/latest)
-  
-</span>
-
-## Step 2: Flash to SD Card
-
-The easiest way to flash the *Homebridge Raspberry Pi Image* to your SD card is to use [Etcher](https://www.balena.io/etcher/). 
-
-1. Download and install the latest version of [Etcher](https://www.balena.io/etcher/).
-2. Open Etcher and select the `Homebridge-Raspbian-vX.X.X.zip` file you have [downloaded](https://github.com/homebridge/homebridge-raspbian-image/releases/latest). There is no need to extract the `.zip` file first.
-3. Choose the drive your SD card has been inserted into.
-4. Click Flash.
+The easiest way to flash the *Homebridge Raspberry Pi Image* to your SD card is to use the [Raspberry Pi Imager](https://www.raspberrypi.org/software/).
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/3979615/78008342-472cfb00-738b-11ea-9b64-cbb50aac6dee.png" width="600px"> 
+    <img src="https://user-images.githubusercontent.com/3979615/117293909-58f99f80-aeb5-11eb-922c-37029f071481.gif" width="600">
 </p>
 
-## Step 3: Connect To Network
+1. Download and install the latest version of [Raspberry Pi Imager](https://www.raspberrypi.org/software/).
+2. Open the *Raspberry Pi Imager* application.
+3. Click **Choose OS**.
+4. Scroll down and select the **Other specific purpose OS** category.
+5. Select **Homebridge**, then choose the latest Homebridge image.
+6. Click **Choose Storage** and select your SD card.
+7. Click **Write**.
+
+*Raspberry Pi Imager* will now download and flash the latest version of the *Homebridge Raspberry Pi Image* to your SD card, this may take several minutes depending on the speed of your internet connection and SD card.
+
+---
+
+**Advanced users:**
+
+If you wish to use another tool such as [Etcher](https://www.balena.io/etcher/) or [`dd`](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md) to flash the Homebridge Raspberry Pi Image, you can manually download the image from our releases page:
+
+<span align="center">
+
+### [Download Latest Version](https://github.com/homebridge/homebridge-raspbian-image/releases/latest)
+
+</span>
+
+## Step 2: Connect To Network
 
 #### Ethernet
 
@@ -51,7 +60,7 @@ Follow these steps to connect your device to WiFi:
 
 If you enter your WiFi credentials incorrectly the **Homebridge WiFi Setup** hotspot will reappear allowing you to try again.
 
-## Step 4: Manage Homebridge
+## Step 3: Manage Homebridge
 
 The [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge `config.json` and manage other aspects of your Homebridge service.
 
@@ -69,7 +78,7 @@ If you're using Windows, or `http://homebridge.local` does not work for you, you
 Once you've found your IP address, login to the web interface by going to `http://<ip address of your server>`.
 
 
-## Step 5: Connect to HomeKit
+## Step 4: Connect to HomeKit
 
 1. Open the Home <img src="https://user-images.githubusercontent.com/3979615/78010622-4ea1d380-738e-11ea-8a17-e6a465eeec35.png" height="16.42px"> app on your device.
 2. Tap the Home tab, then tap <img src="https://user-images.githubusercontent.com/3979615/78010869-9aed1380-738e-11ea-9644-9f46b3633026.png" height="16.42px">.
@@ -81,7 +90,7 @@ Your bridge does not have any accessories yet, so you may receive a message sayi
   <img width="600px" src="https://user-images.githubusercontent.com/3979615/71886653-b16d3f80-3190-11ea-9ff8-49dc4ae4fff0.png">
 </p>
 
-## Step 6: Install and Configure Plugins
+## Step 5: Install and Configure Plugins
 
 Using the Homebridge UI, select the **Plugins** tab and search for the name of the device or plugin you want to install.
 
