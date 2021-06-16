@@ -42,7 +42,7 @@ Once installation is complete go to the address displayed on the screen to finis
 
 For example, `http://homebridge.local:3000`.
 
-When prompted, set the port to `3000` as show below:
+When prompted, set the admin web interface port to `3000` as show below, leave the DNS port on `53`:
 
 ![image](https://user-images.githubusercontent.com/3979615/122200329-488a0b00-cede-11eb-92ff-359edd20b1d9.png)
 
