@@ -23,6 +23,7 @@ The Homebridge Raspberry Pi Image uses [NetworkManager](https://help.ubuntu.com/
 
 ## Third Party Apps
 
+* [[How To Install AdGuard Home]]
 * [[How To Install Pi Hole]]
 * [[How To Install deCONZ for ConBee or RaspBee]]
 
