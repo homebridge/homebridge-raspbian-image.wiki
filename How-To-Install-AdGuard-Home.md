@@ -36,7 +36,7 @@ Choose `Yes`:
 
 AdGuard Home will now install.
 
-### Open AdGuard Home Webpage
+### Open AdGuard Home Interface
 
 Once installation is complete go to the address displayed on the screen to finish setting up AdGuard Home.
 
