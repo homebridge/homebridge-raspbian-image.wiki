@@ -28,7 +28,7 @@ The date / time not automatically being set may be a symptom of a bigger issue:
 You can restart the `systemd-timesyncd` to trigger a date/time sync:
 
 ```
-sudo systemctl restart  systemd-timesync
+sudo systemctl restart  systemd-timesyncd
 ```
 
 If you need to use a different NTP server, you can set them in the `/etc/systemd/timesyncd.conf` file.
