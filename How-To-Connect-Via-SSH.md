@@ -6,12 +6,9 @@ SSH is built into Linux distributions and Mac OS, and is an optional feature in 
 
 See the following guides for using SSH with the OS on your computer or device:
 
-* [Linux & Mac OS](https://www.raspberrypi.org/documentation/remote-access/ssh/unix.md)
-* [Windows 10](https://www.raspberrypi.org/documentation/remote-access/ssh/windows10.md)
-* [Windows](https://www.raspberrypi.org/documentation/remote-access/ssh/windows.md)
-* [iOS](https://www.raspberrypi.org/documentation/remote-access/ssh/ios.md)
-* [Android](https://www.raspberrypi.org/documentation/remote-access/ssh/android.md)
+* [Linux & Mac OS](https://www.raspberrypi.org/documentation/computers/remote-access.html#secure-shell-from-linux-or-mac-os)
+* [Windows 10](https://www.raspberrypi.org/documentation/computers/remote-access.html#secure-shell-from-windows-10)
 
 You can also use the `scp` command to copy files from your local computer to your Homebridge Raspberry Pi over a secure ssh connection:
 
-https://www.raspberrypi.org/documentation/remote-access/ssh/scp.md
+https://www.raspberrypi.org/documentation/computers/remote-access.html#using-secure-copy
