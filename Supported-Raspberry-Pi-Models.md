@@ -7,7 +7,8 @@ The *Homebridge Raspberry Pi Image* can run on all generations of Raspberry Pi t
 | Raspberry Pi 3       | x        | x    |
 | Raspberry Pi Zero W  |          | x    |
 | Raspberry Pi Zero WH |          | x    |
-| Raspberry Pi 3 A+/B+ | x        | x    |
+| Raspberry Pi 3 A+    |          | x    |
+| Raspberry Pi 3 B+    | x        | x    |
 | Raspberry Pi 4 B     | x        | x    |
 
 ## WiFi Dongles
