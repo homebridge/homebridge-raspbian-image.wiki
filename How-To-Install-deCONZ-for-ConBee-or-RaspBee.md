@@ -1,10 +1,20 @@
-## Not currently working! See https://forum.phoscon.de/t/please-create-a-repo-for-debian-11-bullseye/432
-
----
-
 If you have a Raspberry Pi running the Homebridge Raspberry Pi image you can easily install deCONZ / Phoscon using the `hb-config` command. This guide will show you how to install deCONZ in a way that does not conflict with any existing Homebridge services.
 
 Ensure your [ConBee I](https://phoscon.de/en/conbee), [ConBee II](https://phoscon.de/en/conbee2), [RasBee I](https://phoscon.de/en/raspbee), or [RasBee II](https://phoscon.de/en/raspbee2) device is plugged in and you have restarted your Raspberry Pi.
+
+### Update `hb-config`
+
+You will need to update `hb-config` before installing AdGuard Home.
+
+To update `hb-config` run:
+
+```
+sudo hb-config
+```
+
+Then select the `Update` option.
+
+## Install Deconz
 
 To install deCONZ run:
 
