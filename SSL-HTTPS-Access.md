@@ -54,15 +54,8 @@ Before you start make sure you have done the following:
 Install Certbot:
 
 ```
-sudo apt-get install certbot
-```
-
-On current homebridge images the command above is sufficient. If it fails try:
-
-```
 sudo apt-get install certbot python-certbot-nginx
 ```
-
 
 Run Certbot and follow the wizard:
 
