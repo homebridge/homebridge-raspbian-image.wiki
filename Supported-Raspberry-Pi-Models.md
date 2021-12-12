@@ -11,6 +11,8 @@ The *Homebridge Raspberry Pi Image* can run on all generations of Raspberry Pi t
 | Raspberry Pi 3 B+    | x        | x    |
 | Raspberry Pi 4 B     | x        | x    |
 
+**A Raspberry Pi 3 or later is recommended. The Raspberry Pi 1, 2 and Zero W / WH do work, but will not provide an optimal experience.**
+
 ## WiFi Dongles
 
 For devices that do not have built in WiFi, certain dongles / adapters may work, but these are not officially supported by this project.
