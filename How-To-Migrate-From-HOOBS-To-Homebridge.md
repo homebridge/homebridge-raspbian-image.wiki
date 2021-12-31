@@ -8,7 +8,7 @@ This migration will allow you to retain all your existing plugins, config, acces
 
 Before getting started, make sure you have the following:
 
-* A HOOBS instance running HOOBS v3.1.27 or later. This does not necessarily have to be HOOBS running on a Raspberry Pi, any supported platform is fine.
+* A HOOBS instance running HOOBS v3. This does not necessarily have to be HOOBS running on a Raspberry Pi, any supported platform is fine.
 
 ## Step 1: Create HOOBS Backup
 
