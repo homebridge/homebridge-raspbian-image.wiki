@@ -1,4 +1,4 @@
-SSH is enabled by default. The default username is `pi` with password `raspberry`.
+SSH is enabled by default. **The default username is `pi` with password `raspberry`.**
 
 SSH is built into Linux distributions and Mac OS, and is an optional feature in Windows 10. For older Windows versions and mobile devices, third-party SSH clients are available.
 
