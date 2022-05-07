@@ -27,10 +27,6 @@ The Homebridge Raspberry Pi Image uses [NetworkManager](https://help.ubuntu.com/
 * [[How To Install Pi Hole]]
 * [[How To Install deCONZ for ConBee or RaspBee]]
 
-## Node.js
-
-* [How To Update Node.js](https://github.com/homebridge/homebridge-raspbian-image#updating-nodejs)
-
 ## SSL / HTTPS
 
 * [[How To Access Homebridge UI via SSL/HTTPS|SSL HTTPS Access]]
@@ -53,7 +49,8 @@ The Homebridge Raspberry Pi Image uses [NetworkManager](https://help.ubuntu.com/
 | **Stop Command**              | `sudo hb-service stop`                   |
 | **Start Command**             | `sudo hb-service start`                  |
 | **View Logs Command**         | `sudo hb-service logs`                   |
-| **Manage Homebridge Server**  | `sudo hb-config`                 |
+| **Update Node.js**            | `sudo hb-service update-node`            |
+| **Manage Homebridge Server**  | `sudo hb-config`                         |
 | **Manage Network Connections**| `sudo nmtui`                             |
 
 ## Default Settings
