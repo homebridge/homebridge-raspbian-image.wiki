@@ -6,6 +6,10 @@ Since the *Homebridge Raspberry Pi Image* is running Raspbian Linux, if you are 
 
 * [[Getting Started]]
 
+## Updating
+
+* [[How To Update Homebridge and Node.js Packages]]
+
 ## SSH / VNC Access
 
 * [[How To Connect Via SSH]]
