@@ -51,7 +51,6 @@ The Homebridge Raspberry Pi Image uses [NetworkManager](https://help.ubuntu.com/
 | **View Logs Command**         | `sudo hb-service logs`                   |
 | **Update Node.js**            | `sudo hb-service update-node`            |
 | **Manage Homebridge Server**  | `sudo hb-config`                         |
-| **Manage Network Connections**| `sudo nmtui`                             |
 
 ## Default Settings
 
