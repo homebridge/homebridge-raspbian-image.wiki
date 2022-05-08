@@ -1,10 +1,6 @@
 If you have a Raspberry Pi running the Homebridge Raspberry Pi and need to disconnect it from your local WiFi network, you can do this by following these steps.
 
-Run `sudo nmtui` to run the NetworkManager Terminal UI:
-
-```
-sudo nmtui
-```
+Run `sudo hb-config` and select the `Networking` option to run the NetworkManager Terminal UI.
 
 This will bring up this screen, select `Edit a connection`:
 
