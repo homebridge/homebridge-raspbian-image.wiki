@@ -2,7 +2,7 @@ From time to time you will need to update the Node.js runtime and Homebridge pac
 
 ## Updating the Homebridge Package
 
-Updating the Homebridge package will also update Node.js to the recommended version.
+Updating the Homebridge package will also install the recommended version of Node.js.
 
 To update the Homebridge package, you will need to [[connect via SSH |How To Connect Via SSH]] and run:
 
