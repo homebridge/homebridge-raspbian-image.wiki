@@ -38,7 +38,6 @@ The Homebridge Raspberry Pi Image uses [NetworkManager](https://help.ubuntu.com/
 * [How to Add / Remove Homebridge from HomeKit](https://github.com/homebridge/homebridge/wiki/Connecting-Homebridge-To-HomeKit)
 * [Homebridge Config JSON Explained](https://github.com/homebridge/homebridge/wiki/Homebridge-Config-JSON-Explained)
 * [[How To Enable Debug or Insecure Mode]]
-* [[How To Setup Multiple Homebridge Instances]]
 * [How to Backup and Restore Homebridge](https://github.com/homebridge/homebridge/wiki/Backup-and-Restore)
 
 ## Useful Commands
