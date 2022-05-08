@@ -16,7 +16,7 @@ Before you start make sure you have:
 
 ## How To Set A Static IP Address
 
-Run `sudo hb-config` and select the `Networking` option to run the NetworkManager Terminal UI:
+Run `sudo hb-config` and select the `Networking` option to run the NetworkManager Terminal UI.
 
 This will bring up this screen, select `Edit a connection`:
 
