@@ -63,15 +63,15 @@ The Homebridge Raspberry Pi Image uses [NetworkManager](https://help.ubuntu.com/
 
 ## File Paths
 
-|                                      | Path                                        |
-|--------------------------------------|---------------------------------------------|
-| **Homebridge Config File**           | `/var/lib/homebridge/config.json`           |
-| **Homebridge Storage Folder**        | `/var/lib/homebridge`                       |
-| **Homebridge Systemd Service File**  | `/etc/systemd/system/homebridge.service`    |
-| **Homebridge Systemd Env File**      | `/etc/default/homebridge`                   |
-| **Homebridge Nginx Config**          | `/etc/nginx/sites-enabled/homebridge.local` |
-| **Homebridge Nginx SSL Key**         | `/etc/nginx/ssl/homebridge.local.key`       |
-| **Homebridge Nginx SSL Cert**        | `/etc/nginx/ssl/homebridge.local.crt`       |
+|                                      | Path                                                    |
+|--------------------------------------|---------------------------------------------------------|
+| **Homebridge Config File**           | `/var/lib/homebridge/config.json`                       |
+| **Homebridge Storage Folder**        | `/var/lib/homebridge`                                   |
+| **Homebridge Systemd Service File**  | `/lib/systemd/system/homebridge.service`                |
+| **Homebridge Systemd Override File** | `/etc/systemd/system/homebridge.service.d/override.conf`|
+| **Homebridge Nginx Config**          | `/etc/nginx/sites-enabled/homebridge.local`             |
+| **Homebridge Nginx SSL Key**         | `/etc/nginx/ssl/homebridge.local.key`                   |
+| **Homebridge Nginx SSL Cert**        | `/etc/nginx/ssl/homebridge.local.crt`                   |
 
 ## Default Ports
 
