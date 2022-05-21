@@ -62,8 +62,6 @@ The Homebridge Raspberry Pi Image uses [NetworkManager](https://help.ubuntu.com/
 | **Default Hostname**                    | `homebridge.local`                       |
 | **Default SSH Username**                | `pi`                                     |
 | **Default SSH Password**                | `raspberry`                              |
-| **Default Homebridge UI Username**      | `admin`                                  |
-| **Default Homebridge UI Password**      | `admin`                                  |
 
 ## File Paths
 
