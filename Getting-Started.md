@@ -65,8 +65,6 @@ If you enter your WiFi credentials incorrectly the **Homebridge WiFi Setup** hot
 
 The [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge `config.json` and manage other aspects of your Homebridge service.
 
-**The default user is `admin` with password `admin`.**
-
 If you're using macOS or a mobile device, you should be able to access the UI via http://homebridge.local.
 
 If you're using Windows, or `http://homebridge.local` does not work for you, you will need to find the IP address of your Raspberry Pi another way:
