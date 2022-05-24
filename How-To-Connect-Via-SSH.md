@@ -14,3 +14,20 @@ See the following guides for using SSH with the OS on your computer or device:
 You can also use the `scp` command to copy files from your local computer to your Homebridge Raspberry Pi over a secure ssh connection:
 
 https://www.raspberrypi.org/documentation/computers/remote-access.html#using-secure-copy
+
+---
+
+If you encounter this error, it probably means you re-flashed your SD card since last connecting via SSH.
+
+```
+WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!
+...
+Host key for homebridge.local has changed and you have requested strict checking.
+Host key verification failed.
+```
+
+To fix this problem, run the following command, replacing `pi@homebridge.local` with the username and host you are connecting to:
+
+```
+ssh-keygen -R pi@homebridge.local
+```
