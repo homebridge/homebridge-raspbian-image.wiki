@@ -29,5 +29,5 @@ Host key verification failed.
 To fix this problem, run the following command, replacing `pi@homebridge.local` with the exact username and host you are connecting to:
 
 ```
-ssh-keygen -R pi@homebridge.local
+ssh-keygen -R homebridge.local
 ```
