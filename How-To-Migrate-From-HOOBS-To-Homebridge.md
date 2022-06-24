@@ -34,7 +34,7 @@ Once you have logged into the Homebridge UI, proceed to the next step below, the
 ## Step 3: Restore HOOBS Backup to Homebridge
 
 1. If you're migrating your HOOBS setup to a new device, and HOOBS is still online, you should stop the HOOBS service now before restoring the backup file.
-2. Create a new user account using the Homebridge UI Setup Wizard
+2. Create a new user account using the Homebridge UI Setup Wizard, do not choose the *Restore Backup* option on the initial setup screen, this will only work with Homebridge backup archives.
 3. From the upper-right-corner use the dropdown menu to select the **Backup/Restore** option.
 4. From the *Restore* selection click *Browse* and choose the backup file you created earlier. This file is probably in your Downloads directory and named something like `backup-12345678912333.hbfx`.
 5. Click the **Restore Backup** button.
