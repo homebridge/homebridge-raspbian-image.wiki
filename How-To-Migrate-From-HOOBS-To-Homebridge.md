@@ -4,6 +4,8 @@ This migration will allow you to retain all your existing plugins, config, acces
 
 **:bulb: You can migrate a HOOBS instance on running on any platform (HOOBS Box, macOS, Docker, Linux etc.) to Homebridge [on the platform of your choice](https://github.com/homebridge/homebridge/wiki).**
 
+**:warning: Restoring backups from HOOBS v4 is not supported.**
+
 ## Prerequisites
 
 Before getting started, make sure you have the following:
