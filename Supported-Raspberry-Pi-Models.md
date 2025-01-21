@@ -1,19 +1,17 @@
-The *Homebridge Raspberry Pi Image* can run on all generations of Raspberry Pi that include built in networking.
+The *Homebridge Raspberry Pi Image* can run on recent generations of Raspberry Pi that include built in networking.
 
 | Model                | Ethernet | WiFi | 32bit | 64bit |
 |----------------------|----------|------|-------|-------|
-| Raspberry Pi 1 B     | x        |      | x||
 | Raspberry Pi 2       | x        |      | x||
 | Raspberry Pi 3       | x        | x    | x||
-| Raspberry Pi Zero W  |          | x    | x||
-| Raspberry Pi Zero WH |          | x    | x||
 | Raspberry Pi Zero 2 W|          | x    | x| x|
 | Raspberry Pi 3 A+    |          | x    | x| x|
 | Raspberry Pi 3 B+    | x        | x    | x| x|
 | Raspberry Pi 4 B     | x        | x    | x| x|
 | Raspberry Pi 5       | x        | x    | x| x|
 
-**A Raspberry Pi 3 or later is recommended. The Raspberry Pi 1, 2 and Zero W / WH do work, but will not provide an optimal experience.**
+* **Raspberry Pi 1 and Raspberry Pi Zero are no longer supported.**<BR>
+* **A Raspberry Pi 3 or later is recommended. The Raspberry Pi 2 and Zero 2 W do work, but will not provide an optimal experience.**
 
 ## WiFi Dongles
 
