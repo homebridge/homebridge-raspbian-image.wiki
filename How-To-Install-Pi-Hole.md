@@ -10,11 +10,12 @@ sudo hb-config
 
 This will bring up this screen, select `Extra Packages`:
 
-![hb-config-home](https://user-images.githubusercontent.com/3979615/76748581-22ebee80-67cf-11ea-9f56-3fd2397ec641.png)
+<img width="979" height="506" alt="hb-config" src="https://github.com/user-attachments/assets/88f4a30d-e2cf-4804-949f-632973519708" />
+
 
 Select `Pi-Hole`:
 
-![hb-config-extra-packages](https://user-images.githubusercontent.com/3979615/76748655-4020bd00-67cf-11ea-9b05-f89a6b421116.png)
+<img width="979" height="506" alt="hb-config-extra-packages" src="https://github.com/user-attachments/assets/ca92bbb2-30b0-40c9-9e1a-f7a299651eb6" />
 
 At this point you will receive a warning letting you know the Homebridge UI will no longer be available on port 80 if you proceed. After installation you will need to access the Homebridge UI using **https://** or via port **8581**. 
 
@@ -23,6 +24,9 @@ For example:
 * https://homebridge.local
 * http://homebridge.local:8581
 
-![hb-config-pi-hole-warning](https://user-images.githubusercontent.com/3979615/76748834-8c6bfd00-67cf-11ea-9fc6-997dd42086f6.png)
+<img width="979" height="506" alt="hb-config-pi-hole-warning" src="https://github.com/user-attachments/assets/f22ef34c-0e54-4eab-85b2-d774325ab679" />
 
 The Pi-Hole installer will now start. Follow the prompts to finish installation.
+
+<img width="979" height="506" alt="Okay" src="https://github.com/user-attachments/assets/f2c891f6-9ee9-4b2b-8b7b-15f59cabfc91" />
+
