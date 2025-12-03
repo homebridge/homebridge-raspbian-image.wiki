@@ -47,7 +47,7 @@ If you wish to use another tool such as [Etcher](https://www.balena.io/etcher/) 
 
 </span>
 
-## Step 2: First boot for Release 1.8.0 or greater
+## Step 2: First boot for Release 1.4.0 or greater
 
 For first boot a monitor and keyboard must be attached so that a local administrator account can be created.
 
@@ -76,7 +76,7 @@ If you enter your WiFi credentials incorrectly the **Homebridge WiFi Setup** hot
 
 ![](https://user-images.githubusercontent.com/3979615/75397237-7e525b80-594a-11ea-9be0-4f064b6a4178.png)
 
-## Step 2: Connect To Network ( Release's < 1.8.0 )
+## Step 2: Connect To Network ( Release's < 1.4.0 )
 
 #### Ethernet
 
