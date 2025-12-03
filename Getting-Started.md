@@ -47,7 +47,33 @@ If you wish to use another tool such as [Etcher](https://www.balena.io/etcher/) 
 
 </span>
 
-## Step 2: Connect To Network
+## Step 2: First boot for Release 1.8.0 or greater
+
+For first boot a monitor and keyboard must be attached so that a local administrator account can be created.
+
+### Ethernet
+
+1. Power on your device with an Ethernet cable, monitor and keyboard attached.
+2. After a few minutes a screen will appear requesting keyboard setup, then creation of a local administrator account.  Please create an account, and remember the password.  This will be used if you need to SSH into your RPI in the future.
+
+No additional configuration is required to connect.
+
+### WiFi
+
+Follow these steps to connect your device to WiFi:
+
+1. Power on your device without an Ethernet cable attached, but with a monitor and keyboard attached.
+2. After a few minutes a screen will appear requesting keyboard setup, then creation of a local administrator account.  Please create an account, and remember the password.  This will be used if you need to SSH into your RPI in the future.
+3. Use your mobile phone to scan for new WiFi networks
+4. Connect to the hotspot named **Homebridge WiFi Setup**
+5. Wait a few moments until the captive portal opens, this portal will allow you to connect the Raspberry Pi to your local WiFi network.
+
+If you enter your WiFi credentials incorrectly the **Homebridge WiFi Setup** hotspot will reappear allowing you to try again.
+
+
+![](https://user-images.githubusercontent.com/3979615/75397237-7e525b80-594a-11ea-9be0-4f064b6a4178.png)
+
+## Step 2: Connect To Network ( Release's < 1.8.0 )
 
 #### Ethernet
 
