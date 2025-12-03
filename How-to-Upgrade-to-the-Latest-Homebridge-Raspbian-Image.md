@@ -21,7 +21,7 @@ Access to your current Homebridge UI interface
 Follow the steps to create a new SD Card image from here - https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started#step-1-download-and-flash-to-sd-card
 
 ## Step 3: Restore Your Backup
-<img align="right" width="500" alt="Welcome Screen" src="https://github.com/user-attachments/assets/3658bac8-dbc9-4d04-8133-dd4a81ce9a64" />
+<img align="right" width="400" alt="Welcome Screen" src="https://github.com/user-attachments/assets/3658bac8-dbc9-4d04-8133-dd4a81ce9a64" />
 
 After completing first boot steps and creating a local administrator account
 
