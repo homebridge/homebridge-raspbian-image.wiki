@@ -52,7 +52,7 @@ If you wish to use another tool such as [Etcher](https://www.balena.io/etcher/) 
 For first boot a monitor and keyboard must be attached so that a local administrator account can be created.
 
 ### Ethernet
-<img align="right" width="600" alt="Configure Keyboard" src="https://github.com/user-attachments/assets/84c09a29-490b-4e42-b73a-a7d4f9962654" />
+<img align="right" width="400" alt="Configure Keyboard" src="https://github.com/user-attachments/assets/84c09a29-490b-4e42-b73a-a7d4f9962654" />
 
 1. Power on your device with an Ethernet cable, monitor and keyboard attached.
 2. After a few minutes a screen will appear requesting keyboard setup, then creation of a local administrator account.  Please create an account, and remember the password.  This will be used if you need to SSH into your RPI in the future.
@@ -60,13 +60,13 @@ For first boot a monitor and keyboard must be attached so that a local administr
 No additional configuration is required to connect.
 
 ### WiFi
-<img align="right" width="600" alt="Create Admin Account" src="https://github.com/user-attachments/assets/3fae64c0-8956-4d0c-b964-e3852ddfa4f9" />
 
 
 Follow these steps to connect your device to WiFi:
 
 1. Power on your device without an Ethernet cable attached, but with a monitor and keyboard attached.
 2. After a few minutes a screen will appear requesting keyboard setup, then creation of a local administrator account.  Please create an account, and remember the password.  This will be used if you need to SSH into your RPI in the future.
+<img align="right" width="400" alt="Create Admin Account" src="https://github.com/user-attachments/assets/3fae64c0-8956-4d0c-b964-e3852ddfa4f9" />
 3. Use your mobile phone to scan for new WiFi networks
 4. Connect to the hotspot named **Homebridge WiFi Setup**
 5. Wait a few moments until the captive portal opens, this portal will allow you to connect the Raspberry Pi to your local WiFi network.
@@ -101,16 +101,18 @@ If you enter your WiFi credentials incorrectly the **Homebridge WiFi Setup** hot
 
 ## Step 3: Manage Homebridge
 
-<img align="right" width="600" alt="First Boot" src="https://github.com/user-attachments/assets/9b719cd7-a956-40ec-b1ba-6269dfe39b62" />
+<img align="right" width="400" alt="First Boot" src="https://github.com/user-attachments/assets/9b719cd7-a956-40ec-b1ba-6269dfe39b62" />
 The [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge `config.json` and manage other aspects of your Homebridge service.
 
 If you're using macOS or a mobile device, you should be able to access the UI via http://homebridge.local.
 
-<img align="right" width="600" src="https://user-images.githubusercontent.com/3979615/71886653-b16d3f80-3190-11ea-9ff8-49dc4ae4fff0.png">
+
 If you're using Windows, or `http://homebridge.local` does not work for you, you will need to find the IP address of your Raspberry Pi another way:
 
 1. Login to your router and find the "connected devices" or "dhcp clients" page to find the IP address that was assigned to the Raspberry Pi.
 2. Use an iPhone to access `http://homebridge.local`, once you login using the default username and password (admin/admin) you can find the IP address under System Information.
+<img align="right" width="400" src="https://user-images.githubusercontent.com/3979615/71886653-b16d3f80-3190-11ea-9ff8-49dc4ae4fff0.png">
+
 3. Download the [Fing](https://www.fing.com/) app for [iOS](https://itunes.apple.com/us/app/fing-network-scanner/id430921107?mt=8) or [Android](https://play.google.com/store/apps/details?id=com.overlook.android.fing&hl=en_GB) to scan your network to find the IP address of your Raspberry Pi.
 4. As a last resort, if you plug a monitor into your Raspberry Pi, the IP address will be displayed on the attached screen once it has finished booting.
 
