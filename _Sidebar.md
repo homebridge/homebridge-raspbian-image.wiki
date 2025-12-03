@@ -1,5 +1,3 @@
-# Homebridge Raspbian Image
-
 ## Getting Started
 * [[Home]]
 * [[Getting Started]]
