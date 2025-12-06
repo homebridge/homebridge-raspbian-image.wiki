@@ -30,7 +30,8 @@ The easiest way to flash the *Homebridge Raspberry Pi Image* to your SD card is 
   - **64bit** - For RPI 3B, 3B+, 3A+, 4B, 400, 5, CM3, CM3+, CM4, CM4S, Zero 2 W (**Recommended**)
 9. Click **Choose Storage** and select your SD card.
 10. Click **Next**
-11. For **Use OS Customisation**, select **No**
+11. For **Use OS Customisation**, select **No** ( During first boot it will prompt for creation of a local administrator account ).  If you select **Yes**, please supply your customizations, and enable SSH with password authentication.
+
 12. Click **Write**
 
 *Raspberry Pi Imager* will now download and flash the latest version of the *Homebridge Raspberry Pi Image* to your SD card, this may take several minutes depending on the speed of your internet connection and SD card.
@@ -49,7 +50,7 @@ If you wish to use another tool such as [Etcher](https://www.balena.io/etcher/) 
 
 ## Step 2: First boot for Release 1.4.0 or greater
 
-For first boot a monitor and keyboard must be attached so that a local administrator account can be created.
+For first boot a monitor and keyboard must be attached so that a local administrator account can be created. ( Not required if Customizations are applied )
 
 ### Ethernet
 <img align="right" width="400" alt="Configure Keyboard" src="https://github.com/user-attachments/assets/84c09a29-490b-4e42-b73a-a7d4f9962654" />
