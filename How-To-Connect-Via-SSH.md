@@ -1,6 +1,14 @@
 SSH is enabled by default.
 
-**The default username is `pi` with password `raspberry`.**
+## For Debian Trixie / Homebridge Raspbian Image v1.4.0 or later releases 
+
+The default username is the local administrator account you created during first boot or via customization when preparing the SD card with Raspberry PI Imager.
+
+## For releases before Debian Trixe / Homebridge Raspbian Image v1.4.0
+
+The default username is `pi` with password `raspberry`.
+
+## Next steps
 
 SSH is built into Linux distributions and Mac OS, and is an optional feature in Windows 10. For older Windows versions and mobile devices, third-party SSH clients are available.
 
