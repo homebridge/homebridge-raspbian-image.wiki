@@ -1,5 +1,9 @@
 The *Homebridge Raspberry Pi Image* is built on Raspbian Lite and is intended to be used as a "headless" server - this means there is no "Desktop" to connect to by default. This article will show you how to setup the Raspbian Desktop with VNC for remote access.
 
+## VNC Support Removed (December 2025)
+
+**Important Notice:** VNC Server support has been temporarily removed from the Homebridge Raspberry Pi image due to compatibility issues with Debian Trixie.
+
 ## Setup
 
 To get started run:
