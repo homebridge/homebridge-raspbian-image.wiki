@@ -13,7 +13,9 @@ Since the *Homebridge Raspberry Pi Image* is running Raspbian Linux, if you are 
 ## SSH / VNC Access
 
 * [[How To Connect Via SSH]]
-* [[How To Connect Via VNC]]
+* ~~[[How To Connect Via VNC]]~~
+
+**Important Notice:** VNC Server support has been temporarily removed from the Homebridge Raspberry Pi image (December 2025) due to compatibility issues with Debian Trixie. You can still access your Raspberry Pi remotely via SSH or the Homebridge web interface at `http://homebridge.local` or your device's IP address.
 
 ## Networking
 
