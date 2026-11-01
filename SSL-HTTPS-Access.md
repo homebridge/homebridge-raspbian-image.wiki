@@ -4,7 +4,7 @@ Secure HTTPS access for the Homebridge UI is enabled by default. The certificate
 
 ## Default SSL Config
 
-The self-signed SSL/TLS certificate and private key are generated on your device the first time you boot the [Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image).
+The self-signed SSL/TLS certificate and private key are generated on your device the first time you boot the [Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image). The certificate is valid for 1000 days.
 
 SSL is handled by Nginx. The config and SSL certificate paths are below:
 
@@ -13,6 +13,16 @@ SSL is handled by Nginx. The config and SSL certificate paths are below:
 | **Homebridge Nginx Config**          | `/etc/nginx/sites-enabled/homebridge.local` |
 | **Homebridge Nginx SSL Key**         | `/etc/nginx/ssl/homebridge.local.key`       |
 | **Homebridge Nginx SSL Cert**        | `/etc/nginx/ssl/homebridge.local.crt`       |
+
+### Create a New Self-Signed Certificate
+
+If your self-signed certificate has expired, delete the old files and a new certificate will be created:
+
+```
+sudo rm /etc/nginx/ssl/homebridge.local.crt /etc/nginx/ssl/homebridge.local.key
+sudo systemctl restart nginx-homebridge-self-signed-cert
+sudo systemctl restart nginx
+```
 
 ## Redirect HTTP to HTTPS
 
@@ -30,7 +40,7 @@ Nginx will now reload and all requests to `http://` will be redirected to `https
 
 ![hb-config-nginx-configured-success](https://user-images.githubusercontent.com/3979615/76852565-bd1b6780-689f-11ea-99a8-c93a01b5b1e3.png)
 
-## Custom SSL Cerfificate
+## Custom SSL Certificate
 
 If you wish to install your own SSL certificate, the easiest way to do this is to replace the default key and certificate files with your own, then reload `nginx`:
 
@@ -54,7 +64,8 @@ Before you start make sure you have done the following:
 Install Certbot:
 
 ```
-sudo apt-get install certbot python-certbot-nginx
+sudo apt-get update
+sudo apt-get install certbot python3-certbot-nginx
 ```
 
 Run Certbot and follow the wizard:
@@ -78,14 +89,14 @@ Create a symlink to where Nginx expects to find the SSL certificate for the Home
 > Replace `YOUR_DOMAIN_HERE` with the domain name you entered in the previous step.
 
 ```
-ln -sf /etc/letsencrypt/live/YOUR_DOMAIN_HERE/fullchain.pem /etc/nginx/ssl/homebridge.local.crt
-ln -sf /etc/letsencrypt/live/YOUR_DOMAIN_HERE/privkey.pem /etc/nginx/ssl/homebridge.local.key
+sudo ln -sf /etc/letsencrypt/live/YOUR_DOMAIN_HERE/fullchain.pem /etc/nginx/ssl/homebridge.local.crt
+sudo ln -sf /etc/letsencrypt/live/YOUR_DOMAIN_HERE/privkey.pem /etc/nginx/ssl/homebridge.local.key
 ```
 
 Reload Nginx using the following command:
 
 ```
-nginx -s reload
+sudo nginx -s reload
 ```
 
 If everything worked you should see no warnings from the reload command. You should now be able to access the Homebridge UI by connecting to `https://YOUR_DOMAIN_HERE`.
