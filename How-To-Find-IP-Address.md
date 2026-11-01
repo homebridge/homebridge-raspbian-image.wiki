@@ -8,7 +8,7 @@ In a web browser navigate to your router's IP address e.g. `http://192.168.1.1`,
 
 ### Resolving `homebridge.local` with mDNS
 
-If your device supports mDNS, you can reach your Raspberry Pi by using its hostname and the `.local` suffix. The default hostname on a fresh Homebridge Raspbian install is `homebridge`, so by default any Raspberry Pi running the Homebridge Raspbian Image responds to:
+If your device supports mDNS, you can reach your Raspberry Pi by using its hostname and the `.local` suffix. The default hostname on a fresh Homebridge Raspbian install is `homebridge` (unless you changed it in Raspberry Pi Imager), so by default any Raspberry Pi running the Homebridge Raspbian Image responds to:
 
 ```
 ping homebridge.local
@@ -25,7 +25,7 @@ If you change the system hostname of the Raspberry Pi (e.g., by editing `/etc/ho
 
 ### Getting the IP address of a Pi using your smartphone
 
-The Fing app is a free network scanner for smartphones. It is available for [Android](https://play.google.com/store/apps/details?id=com.overlook.android.fing) and [iOS](https://itunes.apple.com/gb/app/fing-network-scanner/id430921107?mt=8).
+The Fing app is a free network scanner for smartphones. It is available for [Android](https://play.google.com/store/apps/details?id=com.overlook.android.fing) and [iOS](https://apps.apple.com/app/fing-network-scanner/id430921107).
 
 Your phone and your Raspberry Pi have to be on the same network, so connect your phone to the correct wireless network.
 
@@ -34,3 +34,13 @@ When you open the Fing app, touch the refresh button in the upper right-hand cor
 ### Connect A Monitor
 
 If you plug a monitor into your Raspberry Pi, the IP address will be displayed on the attached screen once it has finished booting.
+
+### From the Homebridge UI or Terminal
+
+If you can already open the Homebridge UI, the IP address is shown in the **System Information** widget on the **Status** page.
+
+If you are logged in to the Raspberry Pi with a keyboard and monitor, run:
+
+```
+hostname -I
+```
