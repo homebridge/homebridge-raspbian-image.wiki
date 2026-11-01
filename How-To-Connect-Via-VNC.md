@@ -1,7 +1,6 @@
-The *Homebridge Raspberry Pi Image* is built on Raspbian Lite and is intended to be used as a "headless" server - this means there is no "Desktop" to connect to by default. This article will show you how to setup the Raspbian Desktop with VNC for remote access.
+> **Note:** This page is out of date. VNC Server support was removed from the Homebridge Raspberry Pi Image in December 2025, because of compatibility issues with Debian Trixie. The **RealVNC Server** option is no longer in `hb-config`. This page is kept for reference only. You can still access your Raspberry Pi remotely via [[SSH|How To Connect Via SSH]], or use the Homebridge web interface at `http://homebridge.local` or your device's IP address.
 
-## VNC Support Removed (December 2025)
-**Important Notice:** VNC Server support has been temporarily removed from the Homebridge Raspberry Pi image (December 2025) due to compatibility issues with Debian Trixie. You can still access your Raspberry Pi remotely via SSH or the Homebridge web interface at `http://homebridge.local` or your device's IP address.
+The *Homebridge Raspberry Pi Image* is built on Raspberry Pi OS Lite and is intended to be used as a "headless" server - this means there is no "Desktop" to connect to by default. This article showed how to set up the Raspberry Pi Desktop with VNC for remote access on older images.
 
 ## Setup
 
@@ -60,4 +59,4 @@ sudo apt -y install chromium-browser
 
 ## Further Reading
 
-See https://www.raspberrypi.org/documentation/remote-access/vnc/
+See https://www.raspberrypi.com/documentation/computers/remote-access.html#vnc
