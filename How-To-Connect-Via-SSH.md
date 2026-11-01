@@ -2,26 +2,31 @@ SSH is enabled by default.
 
 ## For Debian Trixie / Homebridge Raspbian Image v1.4.0 or later releases 
 
-The default username is the local administrator account you created during first boot or via customization when preparing the SD card with Raspberry PI Imager.
+The username is the local administrator account you created during first boot, or in the customisation step when you prepared the SD card with Raspberry Pi Imager. The password is the one you set for that account.
 
-## For releases before Debian Trixe / Homebridge Raspbian Image v1.4.0
+## For releases before Debian Trixie / Homebridge Raspbian Image v1.4.0
 
 The default username is `pi` with password `raspberry`.
 
 ## Next steps
 
-SSH is built into Linux distributions and Mac OS, and is an optional feature in Windows 10. For older Windows versions and mobile devices, third-party SSH clients are available.
+SSH is built into Linux, macOS, and Windows 10 and 11. Open a terminal (or *Command Prompt* / *PowerShell* on Windows) and run this command, replacing `<username>` with your username:
 
-**You will need to know the IP address of your device to connect via SSH. See [[How To Find IP Address]] for instructions on how to do this.**
+```
+ssh <username>@homebridge.local
+```
 
-See the following guides for using SSH with the OS on your computer or device:
+For mobile devices, third-party SSH apps are available.
 
-* [Linux & Mac OS](https://www.raspberrypi.org/documentation/computers/remote-access.html#secure-shell-from-linux-or-mac-os)
-* [Windows 10](https://www.raspberrypi.org/documentation/computers/remote-access.html#secure-shell-from-windows-10)
+**If `homebridge.local` does not work, you will need to use the IP address of your device instead. See [[How To Find IP Address]] for instructions on how to find it.**
 
-You can also use the `scp` command to copy files from your local computer to your Homebridge Raspberry Pi over a secure ssh connection:
+See the Raspberry Pi guide for more help using SSH:
 
-https://www.raspberrypi.org/documentation/computers/remote-access.html#using-secure-copy
+* [Access a remote terminal with SSH](https://www.raspberrypi.com/documentation/computers/remote-access.html#ssh)
+
+You can also use the `scp` command to copy files from your local computer to your Homebridge Raspberry Pi over a secure SSH connection:
+
+* [Share files with SCP](https://www.raspberrypi.com/documentation/computers/remote-access.html#scp)
 
 ---
 
@@ -34,7 +39,7 @@ Host key for homebridge.local has changed and you have requested strict checking
 Host key verification failed.
 ```
 
-To fix this problem, run the following command, replacing `pi@homebridge.local` with the exact username and host you are connecting to:
+To fix this problem, run the following command, replacing `homebridge.local` with the exact hostname or IP address you are connecting to:
 
 ```
 ssh-keygen -R homebridge.local
