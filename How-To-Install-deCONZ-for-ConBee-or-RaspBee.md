@@ -1,10 +1,10 @@
 If you have a Raspberry Pi running the Homebridge Raspberry Pi image you can easily install deCONZ / Phoscon using the `hb-config` command. This guide will show you how to install deCONZ in a way that does not conflict with any existing Homebridge services.
 
-Ensure your [ConBee I](https://phoscon.de/en/conbee), [ConBee II](https://phoscon.de/en/conbee2), [RasBee I](https://phoscon.de/en/raspbee), or [RasBee II](https://phoscon.de/en/raspbee2) device is plugged in and you have restarted your Raspberry Pi.
+Ensure your [ConBee I](https://phoscon.de/en/conbee), [ConBee II](https://phoscon.de/en/conbee2), [RaspBee I](https://phoscon.de/en/raspbee), or [RaspBee II](https://phoscon.de/en/raspbee2) device is plugged in and you have restarted your Raspberry Pi.
 
 ### Update `hb-config`
 
-You will need to update `hb-config` before installing AdGuard Home.
+You will need to update `hb-config` before installing deCONZ.
 
 To update `hb-config` run:
 
@@ -14,7 +14,7 @@ sudo hb-config
 
 Then select the `Update` option.
 
-## Install Deconz
+## Install deCONZ
 
 To install deCONZ run:
 
@@ -48,11 +48,11 @@ deCONZ will now be installed and any device-specific configuration done. Once co
 
 No further setup is required.
 
-## RasBee I Only
+## RaspBee I Only
 
 You will now be prompted to restart your Raspberry Pi.
 
-## RasBee II Only
+## RaspBee II Only
 
 You will now be prompted to restart your Raspberry Pi. Once your device has restarted you will need to run the following commands to sync the RTC module:
 
@@ -71,25 +71,27 @@ Note that the default Phoscon port is `4530`.
 
 ## Connect Homebridge
 
-You can now use the [homebridge-hue](https://github.com/ebaauw/homebridge-hue) plugin to expose devices to Homebridge and HomeKit.
+You can now use the [homebridge-deconz](https://github.com/ebaauw/homebridge-deconz) plugin to expose devices to Homebridge and HomeKit. It replaces `homebridge-hue` for deCONZ gateways.
 
-Example `homebridge-hue` config:
+Example `homebridge-deconz` config:
 
 ```json
 {
-    "name": "Hue",
+    "name": "deCONZ",
     "hosts": [
         "127.0.0.1:4530"
     ],
-    "platform": "Hue"
+    "platform": "deCONZ"
 }
 ```
+
+See the [homebridge-deconz wiki](https://github.com/ebaauw/homebridge-deconz/wiki) for more details.
 
 ## Optional: Access deCONZ GUI
 
 If you need to access the deCONZ GUI to perform more advanced options that are not available via Phoscon, you will need to enable and connect to your Raspberry Pi using VNC.
 
-**See [[How To Connect Via VNC]] for instructions.**
+**Note:** VNC Server support was removed from the Homebridge Raspberry Pi Image in December 2025, so these steps only work on older images. See [[How To Connect Via VNC]] for more information.
 
 Once connected via VNC, open a terminal window (inside the VNC session) and stop the background deCONZ service by running:
 
@@ -97,7 +99,7 @@ Once connected via VNC, open a terminal window (inside the VNC session) and stop
 sudo systemctl stop deconz
 ```
 
-Now you can launch the deCONZ GUI by running (this is case sensative):
+Now you can launch the deCONZ GUI by running (this is case sensitive):
 
 ```
 deCONZ
