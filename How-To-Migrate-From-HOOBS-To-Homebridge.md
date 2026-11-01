@@ -2,7 +2,7 @@ The *[Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-ra
 
 This migration will allow you to retain all your existing plugins, config, accessories, automations and HomeKit pairings.
 
-**:bulb: You can migrate a HOOBS instance on running on any platform (HOOBS Box, macOS, Docker, Linux etc.) to Homebridge [on the platform of your choice](https://github.com/homebridge/homebridge/wiki).**
+**:bulb: You can migrate a HOOBS instance running on any platform (HOOBS Box, macOS, Docker, Linux etc.) to Homebridge [on the platform of your choice](https://github.com/homebridge/homebridge/wiki).**
 
 **:warning: Restoring backups from HOOBS v4 is not supported.**
 
@@ -34,10 +34,10 @@ Once you have logged into the Homebridge UI, proceed to the next step below, the
 ## Step 3: Restore HOOBS Backup to Homebridge
 
 1. If you're migrating your HOOBS setup to a new device, and HOOBS is still online, you should stop the HOOBS service now before restoring the backup file.
-2. Create a new user account using the Homebridge UI Setup Wizard, do not choose the *Restore Backup* option on the initial setup screen, this will only work with Homebridge backup archives. Proceed to the Homebridge dashboard.
-3. From the upper-right-corner use the dropdown menu to select the **Backup/Restore** option.
-4. From the *Restore* selection click *Browse* and choose the backup file you created earlier. This file is probably in your Downloads directory and named something like `backup-12345678912333.hbfx`.
-5. Click the **Restore Backup** button.
+2. On the *Welcome to Homebridge* screen, click **Get Started** and create a new user account. Do not choose the **Restore From Backup** option on this screen, as it only works with Homebridge backup archives. Proceed to the Homebridge dashboard.
+3. From the side menu, click **Settings**, then select **Backup & Restore**.
+4. Select **Restore Now**, then choose the backup file you created earlier. This file is probably in your Downloads directory and named something like `backup-12345678912333.hbfx`.
+5. Click the **Restore** button.
 6. Your backup file will now be uploaded and extracted, depending on the size of the backup file this may take some time to complete, please be patient and keep web browser tab open.
 7. Once the backup completes click **Restart Homebridge**.
 
@@ -49,4 +49,4 @@ Check the Homebridge logs to ensure all your plugins are operating correctly. Yo
 
 ## Connection Issues After Restoring
 
-In some rare cases, after doing a restore, you may need to [Reset Homebridge](https://github.com/homebridge/homebridge/wiki/Connecting-Homebridge-To-HomeKit#how-to-remove-homebridge) and re-add the bridge in the Home app. 
+In some rare cases, after doing a restore, you may need to [Reset Homebridge](https://github.com/homebridge/homebridge/wiki/Connecting-Homebridge-To-HomeKit#how-to-reset-homebridge) and re-add the bridge in the Home app. 
