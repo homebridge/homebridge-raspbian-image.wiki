@@ -1,6 +1,6 @@
-The *Homebridge Raspberry Pi Image* is built on Raspbian Lite and is intended to be used as a "headless" server, meaning there is no need to connect a monitor, keyboard or mouse to your device.
+The *Homebridge Raspberry Pi Image* is built on Raspberry Pi OS Lite, based on Debian 13 "Trixie". It is meant to be used as a "headless" server. This means you do not need to keep a monitor, keyboard or mouse connected to your device.
 
-Since the *Homebridge Raspberry Pi Image* is running Raspbian Linux, if you are trying to figure out how to do something that is not Homebridge specific, you should search for instructions related to recent versions of Raspbian Linux elsewhere. The Homebridge project team does not provide support for issues that may arise while installing third party software.
+Since the *Homebridge Raspberry Pi Image* runs Raspberry Pi OS, if you are trying to figure out how to do something that is not Homebridge specific, you should search for instructions for recent versions of Raspberry Pi OS (Debian Trixie) elsewhere. The Homebridge project team does not provide support for issues that may arise while installing third party software.
 
 ## Quick Start Guide
 
@@ -15,13 +15,13 @@ Since the *Homebridge Raspberry Pi Image* is running Raspbian Linux, if you are 
 * [[How To Connect Via SSH]]
 * ~~[[How To Connect Via VNC]]~~
 
-**Important Notice:** VNC Server support has been temporarily removed from the Homebridge Raspberry Pi image (December 2025) due to compatibility issues with Debian Trixie. You can still access your Raspberry Pi remotely via SSH or the Homebridge web interface at `http://homebridge.local` or your device's IP address.
+**Important Notice:** VNC Server support was removed from the Homebridge Raspberry Pi Image in December 2025, soon after the image moved to Debian Trixie, because of compatibility issues. You can still access your Raspberry Pi remotely via SSH, or use the Homebridge web interface at `http://homebridge.local` or your device's IP address.
 
 ## Networking
 
-The Homebridge Raspberry Pi Image uses [NetworkManager](https://help.ubuntu.com/community/NetworkManager) to manage network connections.
+The Homebridge Raspberry Pi Image uses [NetworkManager](https://networkmanager.dev/) to manage network connections.
 
-* [How To Setup WiFi](https://github.com/homebridge/homebridge-raspbian-image#wifi-setup)
+* [How To Setup WiFi](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started#wifi)
 * [[How To Find IP Address]]
 * [[How To Reset WiFi]]
 * [[How To Disable WiFi Setup Portal]]
@@ -54,6 +54,7 @@ The Homebridge Raspberry Pi Image uses [NetworkManager](https://help.ubuntu.com/
 | **Start Command**             | `sudo hb-service start`                  |
 | **View Logs Command**         | `sudo hb-service logs`                   |
 | **Update Node.js**            | `sudo hb-service update-node`            |
+| **Enter Homebridge Shell**    | `sudo hb-shell`                          |
 | **Manage Homebridge Server**  | `sudo hb-config`                         |
 
 ## Default Settings
@@ -61,8 +62,10 @@ The Homebridge Raspberry Pi Image uses [NetworkManager](https://help.ubuntu.com/
 |                                         | Default Value                            |
 |-----------------------------------------|------------------------------------------|
 | **Default Hostname**                    | `homebridge.local`                       |
-| **Default SSH Username**                | `pi`                                     |
-| **Default SSH Password**                | `raspberry`                              |
+| **SSH Username**                        | The account you created on first boot, or in Raspberry Pi Imager |
+| **SSH Password**                        | The password you set for that account    |
+
+Images older than v1.4.0 (before December 2025) used the username `pi` and password `raspberry`. See [[How To Connect Via SSH]].
 
 ## File Paths
 
@@ -70,6 +73,8 @@ The Homebridge Raspberry Pi Image uses [NetworkManager](https://help.ubuntu.com/
 |--------------------------------------|---------------------------------------------------------|
 | **Homebridge Config File**           | `/var/lib/homebridge/config.json`                       |
 | **Homebridge Storage Folder**        | `/var/lib/homebridge`                                   |
+| **Homebridge Plugin Folder**         | `/var/lib/homebridge/node_modules`                      |
+| **Node.js Path**                     | `/opt/homebridge/bin/node`                              |
 | **Homebridge Systemd Service File**  | `/lib/systemd/system/homebridge.service`                |
 | **Homebridge Systemd Override File** | `/etc/systemd/system/homebridge.service.d/override.conf`|
 | **Homebridge Nginx Config**          | `/etc/nginx/sites-enabled/homebridge.local`             |
