@@ -42,10 +42,12 @@ Once installation is complete go to the address displayed on the screen to finis
 
 For example, `http://homebridge.local:3000`.
 
-When prompted, set the admin web interface port to `3000` as show below, leave the DNS port on `53`:
+When prompted, set the admin web interface port to `3000` as shown below, and leave the DNS port on `53`. Do not use port `80`, as this is used by the Homebridge UI:
 
 ![image](https://user-images.githubusercontent.com/3979615/122200329-488a0b00-cede-11eb-92ff-359edd20b1d9.png)
 
 Follow the prompts to finish installation.
 
+### Uninstall AdGuard Home
 
+To uninstall AdGuard Home, run `sudo hb-config`, select `Extra Packages`, then `AdGuard Home` again. You will be asked if you want to uninstall it.
