@@ -50,4 +50,4 @@ hb-service update-node
 sudo hb-service update-node 22
 ```
 
-`hb-service update-node` will not install a Node.js version older than v22.12.0. See [How To Update Node.js](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js) on the Homebridge wiki for the supported Node.js versions, and how to choose a major version.
+`hb-service update-node` will not install a Node.js version older than v22.12.0. Homebridge v2.6.0 and later need v22.20.0 or later. See [How To Update Node.js](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js) on the Homebridge wiki for the supported Node.js versions, and how to choose a major version.
